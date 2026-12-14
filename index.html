@@ -328,6 +328,12 @@ dialog.closing::backdrop { opacity: 0; transition: opacity .18s; }
   animation: dlg-in .35s var(--ease-em); container: dlg / inline-size;
 }
 dialog.small .dlg { width: min(400px, calc(100vw - 48px)); }
+/* A window sits on whole pixels. Centred, its corner can fall on a fraction of a pixel; while it animates in the
+   browser draws its contents from the nearest whole pixel, and once it settles the text, icons and switches inside
+   jumped by that fraction. snapDialog measures where it lands and nudges it by the fraction (the drawer the same,
+   from its right edge), so both draw from the same place. */
+.dlg { position: relative; left: var(--snap-x, 0px); top: var(--snap-y, 0px); }
+.drawer { right: calc(-1 * var(--snap-x, 0px)); }
 #dlg-history .dlg { height: max(60dvh, calc(100dvh - 2 * var(--toast-room))); }   /* a set height: changing a filter never resizes it */
 #dlg-history .dlg-body { flex: 1; min-height: 0; }   /* the inside fills that height, so a dropdown's list always has room to open in full */
 dialog.closing .dlg { animation: dlg-out .18s var(--ease) forwards; }
@@ -6390,7 +6396,25 @@ function openDialog(dlg) {
   if (!dlg.open) { dlg.showModal(); raiseConfetti(); dlg.tabIndex = -1; dlg.focus({ preventScroll: true });   // focus on the pop-up itself, not a ringed first button; Tab moves in
     dlg.dataset.order = openDialog.n = (openDialog.n || 0) + 1; }
   const body = dlg.querySelector('.dlg-body'); if (body) { body.scrollTo(0, 0); edgeFade(body); }
+  snapDialog(dlg);
 }
+/* Whole pixels for a window (see .dlg): the pop-up's own outline is where its window sits before the nudge, so
+   it's measured from that. A sheet resting on the bottom edge is only ever nudged down, so no gap opens under it. */
+function snapDialog(dlg) {
+  const box = dlg.querySelector('.dlg'); if (!box || !dlg.open) return;
+  const r = dlg.getBoundingClientRect();
+  if (!r.width) return;
+  const near = v => Math.round(v) - v, up = v => Math.ceil(v - .001) - v;
+  box.style.setProperty('--snap-x', near(r.left).toFixed(4) + 'px');
+  box.style.setProperty('--snap-y', (r.bottom >= innerHeight - 1 ? up(r.top) : near(r.top)).toFixed(4) + 'px');
+}
+function snapDrawer() {
+  const d = $('#drawer'); if (!d) return;
+  const left = document.documentElement.clientWidth - d.getBoundingClientRect().width;
+  d.style.setProperty('--snap-x', (Math.ceil(left - .001) - left).toFixed(4) + 'px');
+}
+if (window.ResizeObserver) { const ro = new ResizeObserver(es => es.forEach(e => snapDialog(e.target))); $$('dialog').forEach(d => ro.observe(d)); }   // a window that changes height is re-centred
+addEventListener('resize', () => { $$('dialog[open]').forEach(snapDialog); snapDrawer(); });
 /* The fade under a window's header follows its body's scroll: none at the top, full after 28px. */
 function edgeFade(body) {
   const box = body.closest('.dlg'); if (!box) return;
@@ -6493,7 +6517,7 @@ const Where = (() => {
   });
   return { sync, modeFromAddress, restore, takeLevelFocus };
 })();
-function openDrawer() { renderChrome(); $('#drawer').classList.add('open'); $('#scrim').classList.add('open'); Where.sync(); }
+function openDrawer() { renderChrome(); snapDrawer(); $('#drawer').classList.add('open'); $('#scrim').classList.add('open'); Where.sync(); }
 function closeDrawer() { $('#drawer').classList.remove('open'); $('#scrim').classList.remove('open'); if (typeof Where !== 'undefined') Where.sync(); }
 
 /* ---------- Outcome ---------- */

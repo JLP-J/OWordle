@@ -1,5 +1,5 @@
 // Bump this version every time you push a change, so installed copies pick it up.
-const CACHE = 'owordle-v23';
+const CACHE = 'owordle-v24';
 
 const FILES = [
   './',
