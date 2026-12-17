@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <!-- THE GAME'S VERSION. Raise it every time you push a change: copies people already have look at this line on GitHub
      and update themselves when it is higher than theirs. This is the only place it needs changing. Keep it near the top. -->
-<meta name="version" content="2.1.1">
+<meta name="version" content="2.1.2">
 <!-- Don't paint anything until the game has been drawn (the mark is right after the script that draws it), so a refresh never shows an empty page for a frame -->
 <link rel="expect" href="#drawn" blocking="render">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
@@ -2405,6 +2405,9 @@ REWARDS_DB.push(...[
   [160, 'win_sfx', 'win_sound_30', 'Rocket', '🚀'], [168.5, 'lose_sfx', 'lose_sound_30', 'Splat', '🥧'],
   // four more keyboard and board skin sets, so there are 40 skins
   [170, 'kb_effect', 'denim', 'Denim', '👖'], [171, 'kb_effect', 'circuit', 'Circuit', '🔌'], [172, 'kb_effect', 'comic', 'Comic', '💥'], [173, 'kb_effect', 'origami', 'Origami', '🦢'],
+  // six more palettes, so there are 30 (three light, three dark), set between the older ones so they come up evenly
+  [27, 'theme', 'sky', 'Sky', '🌤️'], [60, 'theme', 'berry', 'Berry', '🍇'], [84, 'theme', 'clover', 'Clover', '☘️'],
+  [115, 'theme', 'ember', 'Ember', '🔥'], [138, 'theme', 'honey', 'Honey', '🍯'], [162, 'theme', 'aurora', 'Aurora', '🌌'],
 ].map(([lvl, type, id, name, icon]) => ({ lvl, type, id, name, icon })));
 // ...and two more backgrounds, toned like the others so tiles, keys and the title stay readable on them
 REWARDS_DB.push(
@@ -2967,16 +2970,16 @@ const Events = (() => {
     lunar:        L(['ruby'],              ['fire', 'golden'],      ['lanterns'],      ['lantern'],   ['lantern'],   ['poppers', 'fireworks'],   ['warm'],        ['win_sound_19'], ['lose_sound_15']),   // red and gold, firecrackers · Drum Roll, Gong
     valentine:    L(['cotton'],            ['cherry'],              ['hearts'],        ['love'],      ['love'],      ['sweetheart', 'heart'],    ['berry'],       ['win_sound_7'],  ['lose_sound_17']),   // pinks · Harp, Sad Strings
     mardigras:    L(['indigo', 'plum'],    ['portal', 'nebula'],    ['notes'],         ['mosaic'],    ['mosaic'],    ['parade', 'curtain'],      ['royal_gold'],  ['win_sound_26'], ['lose_sound_3']),    // purple, teal and gold, a jazz parade · Jazz, Trombone
-    stpatrick:    L(['teal', 'pine'],      ['forest', 'emerald'],   ['clovers'],       ['clover'],    ['clover'],    ['fountain', 'spray'],      ['meadow'],      ['win_sound_8'],  ['lose_sound_23']),   // greens, a pot of gold · Coin, Womp
+    stpatrick:    L(['clover', 'teal'],    ['forest', 'emerald'],   ['clovers'],       ['clover'],    ['clover'],    ['fountain', 'spray'],      ['meadow'],      ['win_sound_8'],  ['lose_sound_23']),   // greens, a pot of gold · Coin, Womp
     spring:       L(['sage'],              ['mint'],                ['dandelion'],     ['jelly'],     ['jelly'],     ['bouquet'],                ['spring'],      ['win_sound_29'], ['lose_sound_26']),   // fresh green, clear jelly keys, flowers · Panpipe, Drip (a spring shower)
     easter:       L(['lilac'],             ['lavender', 'seafoam'], ['butterflies'],   ['easter'],    ['easter'],    ['pop_balloons', 'balloons'], ['pastel'],    ['win_sound_17'], ['lose_sound_10']),   // pastels · Xylophone, Bonk
     pride:        L(['coral', 'cotton'],   ['prism'],               ['rainbows'],      ['rainbow'],   ['rainbow'],   ['arch', 'parade'],         ['default'],     ['win_sound_28'], ['lose_sound_25']),   // the rainbow on a warm light palette · Stomp, Tape Stop
     summer:       L(['citrus'],            ['solar'],               ['fish'],          ['melon'],     ['melon'],     ['wave'],                   ['watermelon'],  ['win_sound_12'], ['lose_sound_24']),   // sun, sea and watermelon · Steel Drum, Sink
     autumn:       L(['latte'],             ['timber'],              ['leaves'],        ['leaves'],    ['leaves'],    ['vortex'],                 ['copper'],      ['win_sound_9'],  ['lose_sound_28']),   // browns and copper, leaves in a whirl · Marimba, Tumble
     halloween:    L(['plum'],              ['vampire'],             ['bats'],          ['pumpkin'],   ['pumpkin'],   ['explosion'],              ['spooky'],      ['win_sound_27'], ['lose_sound_29']),   // purple, black and orange · Organ, Creak
-    bonfire:      L(['mocha'],             ['eclipse'],             ['embers'],        ['lava'],      ['lava'],      ['crossfire', 'fireworks'], ['fire_ice'],    ['win_sound_30'], ['lose_sound_20']),   // a glowing fire on a cold night · Rocket, Dud
+    bonfire:      L(['ember', 'mocha'],    ['eclipse'],             ['embers'],        ['lava'],      ['lava'],      ['crossfire', 'fireworks'], ['fire_ice'],    ['win_sound_30'], ['lose_sound_20']),   // a glowing fire on a cold night · Rocket, Dud
     diwali:       L(['peach'],             ['grapefruit', 'golden'], ['lanterns'],     ['rangoli'],   ['rangoli'],   ['cascade', 'fireworks'],   ['jewel'],       ['win_sound_23'], ['lose_sound_9']),    // saffron and jewel colours, cascading lights · Sparkle, Shutdown
-    thanksgiving: L(['sepia'],             ['golden'],              ['leaves'],        ['pie'],       ['pie'],       ['balloons'],               ['neapolitan'],  ['win_sound_14'], ['lose_sound_8']),    // harvest gold, pie and cream, parade balloons · Choir, Thud
+    thanksgiving: L(['honey', 'sepia'],    ['golden'],              ['leaves'],        ['pie'],       ['pie'],       ['balloons'],               ['neapolitan'],  ['win_sound_14'], ['lose_sound_8']),    // harvest gold, pie and cream, parade balloons · Choir, Thud
     christmas:    L(['pine'],              ['jungle'],              ['fairylights'],   ['gift'],      ['gift'],      ['superstar'],              ['redgreen'],    ['win_sound_13'], ['lose_sound_21']),   // red and green, lights on the tree · Sleigh Bells, Nope
     winter:       L(['glacier'],           ['arctic'],              ['snow'],          ['snow'],      ['snow'],      ['classic', 'halo'],        ['silver'],      ['win_sound_11'], ['lose_sound_7']),    // ice blue and silver, falling snow · Music Box, Gloom
   };
@@ -3380,6 +3383,16 @@ const PALETTES = {
   pine: { seed: '#1c7e57', dark: true, tiles: ['#4fae5c', '#d4a537', '#3b4741'] },
   coral: { seed: '#ef6c70', dark: false, tiles: ['#2f9e8f', '#f2b134', '#bba5a6'] },
   indigo: { seed: '#4f55c8', dark: true, tiles: ['#3fb68b', '#e5b33c', '#3b3e60'] },
+  /* six more, each a look none of the others has: a fresh clover green, a clear sky blue and a buttery honey gold (light);
+     ember orange on charcoal, aurora pink and violet over a deep teal night, and berry pink on wine (dark). Aurora and
+     Berry tint their pages with a hue of their own (nh), the way Cyberpunk does. Their tile colours sit at least as far
+     apart as the older palettes' (CIEDE2000 over 21 for every pair) */
+  clover: { seed: '#1e8e47', dark: false, nc: 6, tiles: ['#26944c', '#e6b325', '#a2aea5'] },
+  sky: { seed: '#009bc9', dark: false, nc: 6, tiles: ['#2aa876', '#f4b443', '#8fb0c0'] },
+  honey: { seed: '#cca00d', dark: false, nc: 14, tiles: ['#4f9a45', '#e8862a', '#988973'] },
+  ember: { seed: '#f36334', dark: true, nc: 2, tiles: ['#5fae55', '#ff8a1f', '#4d423d'] },
+  aurora: { seed: '#d4589f', dark: true, nh: 215, nc: 10, tiles: ['#2fbf8f', '#c58af9', '#34405a'] },
+  berry: { seed: '#e243a6', dark: true, nh: 345, nc: 9, tiles: ['#3cc28f', '#ff7eb6', '#59434e'] },
 };
 /* Colour-blind modes: tile colours that stay clearly apart for each kind of colour blindness, in place of the
    palette's green and yellow. Checked with a standard simulation of each (Machado 2009, full strength): the closest
@@ -4045,6 +4058,12 @@ const ART = (() => {
     'theme:pine': screen('#13201b', '#85c8a6', ['#4fae5c', '#d4a537', '#3b4741'], true),
     'theme:coral': screen('#fff0ee', '#e96f75', ['#2f9e8f', '#f2b134', '#bba5a6']),
     'theme:indigo': screen('#15173a', '#9da2ff', ['#3fb68b', '#e5b33c', '#3b3e60'], true),
+    'theme:clover': screen('#eaf7ec', '#2e9a55', ['#26944c', '#e6b325', '#a2aea5']),
+    'theme:sky': screen('#e6f4fc', '#1d9ccb', ['#2aa876', '#f4b443', '#8fb0c0']),
+    'theme:honey': screen('#fdf1d6', '#d29b12', ['#4f9a45', '#e8862a', '#988973']),
+    'theme:ember': screen('#1f1917', '#f2703f', ['#5fae55', '#ff8a1f', '#4d423d'], true),
+    'theme:aurora': screen('#0a2428', '#e478b4', ['#2fbf8f', '#c58af9', '#34405a'], true),
+    'theme:berry': screen('#2b1222', '#ee6fb8', ['#3cc28f', '#ff7eb6', '#59434e'], true),
     'bg_gradient:twilight': tile(lin(180, '#2b2d5c', '#5a3f78', '#8c5b86'), [['P', U(MOON, 60, 44, 34), 'butter'], ['P', starD(30, 30, 6, .5), 'white'], ['P', starD(34, 64, 4.5, .5), 'white'], ['P', starD(76, 72, 4, .5), 'white']]),
     'bg_gradient:seafoam': tile(lin(135, '#c8f1e4', '#d6e9fb'), [['C', 68, 32, 8, 'white'], ['W', 'M18 56C30 46 40 66 52 56C64 46 74 66 84 56', '#6ccbb4', 4], ['W', 'M18 72C30 62 40 82 52 72C64 62 74 82 84 72', '#8fc2f5', 4]]),
     'bg_anim:bokeh': [['c', 36, 44, 24, 'pink'], ['c', 68, 32, 16, 'butter'], ['c', 64, 70, 19, 'sky'], ['h', 'M22 38C22 31 27 26 34 25', 3.4]],
