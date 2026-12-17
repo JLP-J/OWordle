@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <!-- THE GAME'S VERSION. Raise it every time you push a change: copies people already have look at this line on GitHub
      and update themselves when it is higher than theirs. This is the only place it needs changing. Keep it near the top. -->
-<meta name="version" content="2.2.2">
+<meta name="version" content="2.2.3">
 <!-- Don't paint anything until the game has been drawn (the mark is right after the script that draws it), so a refresh never shows an empty page for a frame -->
 <link rel="expect" href="#drawn" blocking="render">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
@@ -6289,6 +6289,24 @@ const Warm = (() => {
   function all() { queue = PAGES.slice(); next(); }
   addEventListener('resize', () => { clearTimeout(t); t = setTimeout(all, 800); });
   return { all };
+})();
+
+/* ---------- Full screen (Android, opened from its home-screen icon) ----------
+   Android paints its own bars above and below an installed web app, in colours the page can't change once it's
+   installed (a home-screen shortcut keeps the ones it was given), so on a light phone a white strip sat under the game.
+   Opened from its icon, the game hides them instead: the first tap of a visit goes full screen (a page may only ask
+   during a tap). Swiping in from the top or bottom edge still shows them for a moment, as in any full-screen app.
+   Not in a browser tab, where the browser's own bars are the visitor's to keep, and not on iPhone or iPad, which
+   have no such bar. */
+(() => {
+  const android = /Android/i.test(navigator.userAgent), el = document.documentElement;
+  const installed = () => ['standalone', 'fullscreen', 'minimal-ui'].some(m => matchMedia(`(display-mode: ${m})`).matches);
+  if (!android || !el.requestFullscreen || !document.fullscreenEnabled) return;
+  const go = () => {
+    if (document.fullscreenElement || !installed() || document.querySelector('.toast.trouble')) return;
+    try { const p = el.requestFullscreen({ navigationUI: 'hide' }); if (p && p.catch) p.catch(() => {}); } catch (e) {}
+  };
+  ['touchend', 'click', 'keydown'].forEach(t => addEventListener(t, go, { capture: true, passive: true }));
 })();
 
 /* ---------- Where you were ----------
