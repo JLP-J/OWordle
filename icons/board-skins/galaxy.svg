@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="216" height="216" class="art" viewBox="-4 -4 108 108" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true">
+<defs>
+<rect id="p1" x="12" y="12" width="76" height="76" rx="17"/>
+<clipPath id="p2">
+<use xlink:href="#p1"/>
+</clipPath>
+<clipPath id="p3">
+<rect x="12" y="12" width="76" height="76" rx="17"/>
+</clipPath>
+<path id="p4" d="M31 37L40 63L50 44L60 63L69 37" fill="none"/>
+</defs>
+<g transform="translate(2.6 3)" opacity=".9" fill="#2a2030" stroke="#2a2030" stroke-width="7">
+<use xlink:href="#p1"/>
+</g>
+<g fill="#fff" stroke="#fff" stroke-width="7">
+<use xlink:href="#p1"/>
+</g>
+<use xlink:href="#p1" fill="#2a1f5a"/>
+<use xlink:href="#p1" fill="#2a2030" opacity=".2"/>
+<g clip-path="url(#p2)">
+<use xlink:href="#p1" fill="#2a1f5a" transform="translate(-3.2 -3.6)"/>
+</g>
+<use xlink:href="#p1" fill="none" stroke="#2a2030" stroke-width="2.6"/>
+<g clip-path="url(#p3)">
+<svg x="12" y="12" width="76" height="76" viewBox="0 0 100 100" preserveAspectRatio="none" overflow="hidden" stroke-linecap="butt" stroke-linejoin="miter">
+<defs>
+<radialGradient id="q1a" cx=".28" cy=".3" r=".6">
+<stop offset="0" stop-color="#aa6eff" stop-opacity=".65"/>
+<stop offset="1" stop-color="#aa6eff" stop-opacity="0"/>
+</radialGradient>
+<radialGradient id="q1b" cx=".76" cy=".72" r=".6">
+<stop offset="0" stop-color="#46aaff" stop-opacity=".55"/>
+<stop offset="1" stop-color="#46aaff" stop-opacity="0"/>
+</radialGradient>
+</defs>
+<rect width="100" height="100" fill="#5a50c4"/>
+<rect width="100" height="100" fill="url(#q1a)"/>
+<rect width="100" height="100" fill="url(#q1b)"/>
+<circle cx="16" cy="20" r="1.6" fill="#fff" fill-opacity="0.95"/>
+<circle cx="80" cy="15" r="1.2" fill="#fff" fill-opacity="0.95"/>
+<circle cx="66" cy="84" r="1.5" fill="#fff" fill-opacity="0.95"/>
+<circle cx="26" cy="76" r="1" fill="#fff" fill-opacity="0.95"/>
+<circle cx="88" cy="56" r="1.1" fill="#fff" fill-opacity="0.95"/>
+<circle cx="42" cy="10" r="0.9" fill="#fff" fill-opacity="0.95"/>
+<circle cx="10" cy="52" r="0.9" fill="#fff" fill-opacity="0.95"/>
+<circle cx="56" cy="92" r="0.8" fill="#fff" fill-opacity="0.95"/>
+<circle cx="92" cy="88" r="1.2" fill="#fff" fill-opacity="0.95"/>
+<path d="M74 30L75.2 34.8L80 36L75.2 37.2L74 42L72.8 37.2L68 36L72.8 34.8Z" fill="#fff" fill-opacity="1"/>
+<path d="M24 58L24.8 61.2L28 62L24.8 62.8L24 66L23.2 62.8L20 62L23.2 61.2Z" fill="#fff" fill-opacity="0.9"/>
+</svg>
+</g>
+<use xlink:href="#p4" stroke="#2a2030" stroke-width="8.6"/>
+<use xlink:href="#p4" stroke="#fffafb" stroke-width="6"/>
+<path d="M21 34C21 26 26 21 33 21" fill="none" stroke="#fff" stroke-width="3.4" opacity=".9"/>
+</svg>

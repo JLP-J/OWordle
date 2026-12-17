@@ -1,0 +1,82 @@
+# O'Wordle: the 3-letter words
+#
+# Each word is in quotes, with a comma between words: "AAH", "ABS". Put a new word anywhere in its part.
+# (The game reads any word of the right length, so a missing comma or quote doesn't matter, and capitals or
+# small letters both work.) Anything after a # is a note, and is skipped.
+#
+# [ANSWERS]  the words a game can pick as its hidden word. You can type them as guesses too.
+# [GUESSES]  the other words you're allowed to type. They are never the answer.
+#
+# Adding or taking out a GUESS is always safe.
+# The ANSWERS are different: each puzzle is picked by its place in this list. Adding, taking out or moving
+# an answer gives every Seeded puzzle code of 3 letters a different word from then on. So change the answers only when you mean to.
+#
+# After changing this file, raise the version at the top of index.html, as for any update.
+
+[ANSWERS]
+"AAH", "ABS", "ACE", "ACT", "ADD", "ADO", "ADS", "AFT", "AGE", "AHA", "AHH", "AID", "AIL", "AIM",
+"AIR", "ALE", "ALL", "ALT", "AMP", "AND", "ANT", "ANY", "APE", "APP", "APT", "ARC", "ARE", "ARK",
+"ARM", "ART", "ASH", "ASK", "ASP", "ASS", "ATE", "AWE", "AWL", "AWW", "AXE", "AYE", "BAD", "BAG",
+"BAH", "BAM", "BAN", "BAP", "BAR", "BAT", "BAY", "BED", "BEE", "BEG", "BET", "BIB", "BID", "BIG",
+"BIN", "BIO", "BIT", "BIZ", "BOB", "BOD", "BOG", "BOO", "BOP", "BOT", "BOW", "BOX", "BOY", "BRA",
+"BRO", "BUB", "BUD", "BUG", "BUM", "BUN", "BUR", "BUS", "BUT", "BUY", "BYE", "CAB", "CAD", "CAM",
+"CAN", "CAP", "CAR", "CAT", "CAY", "COB", "COD", "COG", "CON", "COO", "COP", "COT", "COW", "COY",
+"CRY", "CUB", "CUD", "CUE", "CUP", "CUT", "DAB", "DAD", "DAM", "DAY", "DEN", "DEW", "DIB", "DID",
+"DIE", "DIG", "DIM", "DIN", "DIP", "DIS", "DOC", "DOE", "DOG", "DOH", "DON", "DOT", "DRY", "DUB",
+"DUD", "DUE", "DUG", "DUH", "DUO", "DYE", "EAR", "EAT", "EBB", "EEK", "EEL", "EGG", "EGO", "EKE",
+"ELF", "ELK", "ELM", "EMU", "END", "EON", "ERA", "ERE", "ERR", "EVE", "EWE", "EWW", "EYE", "FAB",
+"FAD", "FAN", "FAR", "FAT", "FAX", "FED", "FEE", "FEW", "FIB", "FIG", "FIN", "FIR", "FIT", "FIX",
+"FLU", "FLY", "FOG", "FOR", "FOX", "FRO", "FRY", "FUN", "FUR", "GAB", "GAG", "GAL", "GAP", "GAS",
+"GAY", "GEE", "GEL", "GEM", "GET", "GIG", "GIN", "GNU", "GOB", "GOD", "GOO", "GOT", "GUM", "GUN",
+"GUT", "GUY", "GYM", "HAD", "HAG", "HAM", "HAS", "HAT", "HAW", "HAY", "HEE", "HEH", "HEM", "HEN",
+"HER", "HEW", "HEX", "HEY", "HID", "HIM", "HIP", "HIS", "HIT", "HMM", "HOG", "HOO", "HOP", "HOT",
+"HOW", "HUB", "HUE", "HUG", "HUH", "HUM", "HUN", "HUT", "ICE", "ICK", "ICY", "IDE", "ILK", "ILL",
+"IMP", "INK", "INN", "INS", "ION", "IRE", "IRK", "ITS", "IVY", "JAB", "JAG", "JAM", "JAR", "JAW",
+"JAY", "JET", "JIB", "JIG", "JOB", "JOG", "JOT", "JOY", "JUG", "JUT", "KEG", "KEY", "KID", "KIN",
+"KIT", "KOI", "LAB", "LAD", "LAG", "LAM", "LAP", "LAW", "LAX", "LAY", "LED", "LEG", "LET", "LID",
+"LIE", "LIP", "LIT", "LOB", "LOG", "LOP", "LOT", "LOW", "LUG", "LUX", "LYE", "MAD", "MAG", "MAN",
+"MAP", "MAR", "MAT", "MAX", "MAY", "MED", "MEH", "MET", "MIC", "MID", "MIX", "MOB", "MOD", "MOM",
+"MOO", "MOP", "MOW", "MUD", "MUG", "MUM", "NAB", "NAG", "NAH", "NAP", "NAW", "NAY", "NEG", "NET",
+"NEW", "NIL", "NIP", "NIT", "NIX", "NOD", "NOG", "NOR", "NOT", "NOW", "NUB", "NUN", "NUT", "OAF",
+"OAK", "OAR", "OAT", "ODD", "ODE", "OFF", "OFT", "OIL", "OLD", "OLE", "ONE", "OOF", "OPS", "OPT",
+"ORB", "ORC", "ORE", "OUR", "OUT", "OWE", "OWL", "OWN", "PAD", "PAL", "PAN", "PAR", "PAT", "PAW",
+"PAY", "PEA", "PEG", "PEN", "PEP", "PER", "PET", "PEW", "PIC", "PIE", "PIG", "PIN", "PIP", "PIT",
+"PLY", "POD", "POO", "POP", "POT", "POW", "PRO", "PRY", "PUB", "PUG", "PUN", "PUP", "PUT", "RAD",
+"RAG", "RAH", "RAM", "RAN", "RAP", "RAT", "RAW", "RAY", "RED", "REF", "REP", "RIB", "RID", "RIG",
+"RIM", "RIP", "ROB", "ROD", "ROT", "ROW", "RUB", "RUE", "RUG", "RUM", "RUN", "RUT", "RYE", "SAD",
+"SAG", "SAP", "SAT", "SAW", "SAX", "SAY", "SEA", "SEE", "SET", "SEW", "SEX", "SHE", "SHH", "SHY",
+"SIM", "SIN", "SIP", "SIR", "SIS", "SIT", "SIX", "SKA", "SKI", "SKY", "SLY", "SOB", "SOD", "SON",
+"SOT", "SOW", "SOY", "SPA", "SPY", "SUB", "SUE", "SUM", "SUN", "SUP", "TAB", "TAD", "TAG", "TAN",
+"TAP", "TAR", "TAT", "TAX", "TEA", "TEE", "TEN", "THE", "THY", "TIC", "TIE", "TIN", "TIP", "TIT",
+"TOE", "TON", "TOO", "TOP", "TOT", "TOW", "TOY", "TRY", "TUB", "TUG", "TUX", "TWO", "UGH", "UHH",
+"UMM", "UMP", "URN", "USE", "VAN", "VAT", "VEG", "VET", "VEX", "VIA", "VID", "VIE", "VOW", "WAD",
+"WAG", "WAR", "WAS", "WAX", "WAY", "WED", "WEE", "WET", "WHO", "WHY", "WIG", "WIN", "WIT", "WIZ",
+"WOE", "WON", "WOO", "WOW", "WRY", "YAH", "YAK", "YAM", "YAP", "YAW", "YAY", "YEA", "YEP", "YES",
+"YET", "YIP", "YON", "YOU", "YUK", "YUM", "YUP", "ZAG", "ZAP", "ZEN", "ZIG", "ZIP", "ZIT", "ZOO"
+
+[GUESSES]
+"ABA", "ABB", "ABY", "ADZ", "AGA", "AGO", "AIN", "AIS", "AIT", "AKA", "ALA", "ALB", "ALP", "AMI",
+"AMU", "ANA", "ANE", "ANI", "ANN", "ANS", "APO", "ARB", "ARD", "ATS", "AUK", "AVA", "AVE", "AVO",
+"AWN", "AZO", "BAA", "BEL", "BEN", "BES", "BEY", "BIS", "BOA", "BON", "BRR", "CAL", "CAW", "CHA",
+"CHE", "CHI", "CID", "CIG", "COL", "COR", "COS", "COX", "COZ", "CRU", "CUR", "CWM", "DAG", "DAH",
+"DAK", "DAN", "DAP", "DAW", "DEB", "DEE", "DEL", "DEY", "DIT", "DOB", "DOM", "DOR", "DOS", "DOW",
+"DUN", "DUR", "DUX", "EAU", "ECO", "ECU", "EDH", "EFF", "EFT", "ELD", "ELL", "ELS", "EMS", "ENG",
+"ENS", "ERG", "ERK", "ETA", "ETH", "FAG", "FAY", "FEN", "FER", "FEU", "FEY", "FEZ", "FID", "FIE",
+"FOB", "FOE", "FOP", "FOU", "FRA", "FUG", "GAD", "GAM", "GAN", "GAR", "GAT", "GEN", "GEO", "GER",
+"GEY", "GIB", "GID", "GIE", "GIP", "GIT", "GOA", "GOV", "GUR", "GUS", "GUV", "GYP", "HAE", "HAH",
+"HAJ", "HAN", "HAP", "HEP", "HES", "HIC", "HIE", "HIN", "HOB", "HOD", "HOE", "HON", "HOS", "HOY",
+"HUI", "IDS", "IFS", "ING", "ISM", "JAP", "JOE", "JOR", "JUD", "JUN", "KAB", "KAT", "KAY", "KEA",
+"KED", "KEF", "KEN", "KEP", "KEX", "KIF", "KIP", "KOA", "KOB", "KOP", "KOR", "KOS", "LAC", "LAR",
+"LAT", "LAV", "LEA", "LEE", "LEI", "LEK", "LEU", "LEV", "LEW", "LEY", "LIB", "LIN", "LIS", "LOO",
+"LOU", "LOX", "LUR", "LUZ", "MAC", "MAE", "MAM", "MAS", "MAW", "MEG", "MEL", "MEN", "MES", "MEW",
+"MHO", "MIG", "MIL", "MIM", "MIR", "MOA", "MOE", "MOG", "MOI", "MON", "MOT", "MUT", "NAE", "NAM",
+"NAN", "NAT", "NEB", "NED", "NIB", "NIM", "NOB", "NOH", "NON", "NTH", "NUS", "OBI", "OCH", "OHM",
+"OHO", "OHS", "OIK", "OKA", "OKE", "OMS", "ONO", "OOH", "OPE", "ORA", "ORT", "OUD", "OVA", "PAH",
+"PAM", "PAP", "PAS", "PAX", "PEC", "PEE", "PES", "PHI", "PIS", "PIX", "POI", "POL", "POM", "POX",
+"PSI", "PUD", "PUL", "PUS", "PYA", "PYE", "PYX", "QUA", "RAJ", "REG", "REV", "REX", "RHO", "RIA",
+"ROC", "ROE", "ROM", "ROO", "RYA", "SAB", "SAC", "SAL", "SAM", "SAN", "SEC", "SEN", "SIB", "SIC",
+"SIG", "SOC", "SOH", "SOL", "SOM", "SOP", "SOS", "SOU", "SOX", "SRI", "STY", "SUD", "SUI", "SUR",
+"TAI", "TAM", "TAO", "TAU", "TAW", "TED", "TET", "TEX", "THO", "TIL", "TIS", "TOD", "TOG", "TOM",
+"TOR", "TUI", "TUM", "TUN", "TUT", "TWA", "TWP", "TYG", "UDO", "UNI", "UPS", "UTE", "UTS", "UTU",
+"VAC", "VAR", "VAS", "VAV", "VIM", "VOE", "WAN", "WAT", "WAW", "WEB", "WEN", "WIS", "WOK", "WOP",
+"WOT", "WYE", "XIS", "YEN", "YER", "YEW", "YIN", "YOB", "YOD", "YOW", "ZED", "ZEE", "ZOA", "ZZZ"

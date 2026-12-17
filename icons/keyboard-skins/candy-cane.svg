@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="216" height="216" class="art" viewBox="-4 -4 108 108" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true">
+<defs>
+<rect id="p1" x="12" y="16" width="76" height="76" rx="17"/>
+<clipPath id="p2">
+<use xlink:href="#p1"/>
+</clipPath>
+<rect id="p3" x="12" y="12" width="76" height="76" rx="17"/>
+<clipPath id="p4">
+<use xlink:href="#p3"/>
+</clipPath>
+<clipPath id="p5">
+<rect x="12" y="12" width="76" height="76" rx="17"/>
+</clipPath>
+<path id="p6" d="M31 37L40 63L50 44L60 63L69 37" fill="none"/>
+</defs>
+<g transform="translate(2.6 3)" opacity=".9" fill="#2a2030" stroke="#2a2030" stroke-width="7">
+<use xlink:href="#p1"/>
+</g>
+<g fill="#fff" stroke="#fff" stroke-width="7">
+<use xlink:href="#p1"/>
+</g>
+<use xlink:href="#p1" fill="#b18b98"/>
+<use xlink:href="#p1" fill="#2a2030" opacity=".2"/>
+<g clip-path="url(#p2)">
+<use xlink:href="#p1" fill="#b18b98" transform="translate(-3.2 -3.6)"/>
+</g>
+<use xlink:href="#p1" fill="none" stroke="#2a2030" stroke-width="2.6"/>
+<g transform="translate(7.9 4.9) scale(0.842)">
+<g transform="translate(2.6 3)" opacity=".9" fill="#2a2030" stroke="#2a2030" stroke-width="7">
+</g>
+<g fill="#fff" stroke="#fff" stroke-width="7">
+</g>
+<use xlink:href="#p3" fill="#f6c0cc"/>
+<use xlink:href="#p3" fill="#2a2030" opacity=".2"/>
+<g clip-path="url(#p4)">
+<use xlink:href="#p3" fill="#f6c0cc" transform="translate(-3.2 -3.6)"/>
+</g>
+<use xlink:href="#p3" fill="none" stroke="#2a2030" stroke-width="2.6"/>
+<g clip-path="url(#p5)">
+<svg x="12" y="12" width="76" height="76" viewBox="0 0 100 100" preserveAspectRatio="none" overflow="hidden" stroke-linecap="butt" stroke-linejoin="miter">
+<rect width="100" height="100" fill="#ea8aa3"/>
+<path d="M-100 0L-91 0L-191 100L-200 100Z" fill="#f6c0cc"/>
+<path d="M-88 0L-86 0L-186 100L-188 100Z" fill="#ffffff"/>
+<path d="M-80 0L-71 0L-171 100L-180 100Z" fill="#f6c0cc"/>
+<path d="M-68 0L-66 0L-166 100L-168 100Z" fill="#ffffff"/>
+<path d="M-60 0L-51 0L-151 100L-160 100Z" fill="#f6c0cc"/>
+<path d="M-48 0L-46 0L-146 100L-148 100Z" fill="#ffffff"/>
+<path d="M-40 0L-31 0L-131 100L-140 100Z" fill="#f6c0cc"/>
+<path d="M-28 0L-26 0L-126 100L-128 100Z" fill="#ffffff"/>
+<path d="M-20 0L-11 0L-111 100L-120 100Z" fill="#f6c0cc"/>
+<path d="M-8 0L-6 0L-106 100L-108 100Z" fill="#ffffff"/>
+<path d="M0 0L9 0L-91 100L-100 100Z" fill="#f6c0cc"/>
+<path d="M12 0L14 0L-86 100L-88 100Z" fill="#ffffff"/>
+<path d="M20 0L29 0L-71 100L-80 100Z" fill="#f6c0cc"/>
+<path d="M32 0L34 0L-66 100L-68 100Z" fill="#ffffff"/>
+<path d="M40 0L49 0L-51 100L-60 100Z" fill="#f6c0cc"/>
+<path d="M52 0L54 0L-46 100L-48 100Z" fill="#ffffff"/>
+<path d="M60 0L69 0L-31 100L-40 100Z" fill="#f6c0cc"/>
+<path d="M72 0L74 0L-26 100L-28 100Z" fill="#ffffff"/>
+<path d="M80 0L89 0L-11 100L-20 100Z" fill="#f6c0cc"/>
+<path d="M92 0L94 0L-6 100L-8 100Z" fill="#ffffff"/>
+<path d="M100 0L109 0L9 100L0 100Z" fill="#f6c0cc"/>
+<path d="M112 0L114 0L14 100L12 100Z" fill="#ffffff"/>
+<path d="M120 0L129 0L29 100L20 100Z" fill="#f6c0cc"/>
+<path d="M132 0L134 0L34 100L32 100Z" fill="#ffffff"/>
+<path d="M140 0L149 0L49 100L40 100Z" fill="#f6c0cc"/>
+<path d="M152 0L154 0L54 100L52 100Z" fill="#ffffff"/>
+<path d="M160 0L169 0L69 100L60 100Z" fill="#f6c0cc"/>
+<path d="M172 0L174 0L74 100L72 100Z" fill="#ffffff"/>
+<path d="M180 0L189 0L89 100L80 100Z" fill="#f6c0cc"/>
+<path d="M192 0L194 0L94 100L92 100Z" fill="#ffffff"/>
+</svg>
+</g>
+<use xlink:href="#p6" stroke="#2a2030" stroke-width="8.6"/>
+<use xlink:href="#p6" stroke="#4a1428" stroke-width="6"/>
+<path d="M21 34C21 26 26 21 33 21" fill="none" stroke="#fff" stroke-width="3.4" opacity=".9"/>
+</g>
+</svg>

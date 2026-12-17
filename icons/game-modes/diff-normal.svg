@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="216" height="216" class="art" viewBox="-4 -4 108 108" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true">
+<defs>
+<path id="p1" d="M72.4 18.1 C82.6 44.3 59.3 77.5 27.6 81.9 C21 50.6 44.3 17.4 72.4 18.1 Z"/>
+<clipPath id="p2">
+<use xlink:href="#p1"/>
+</clipPath>
+</defs>
+<g transform="translate(2.6 3)" opacity=".9" fill="#2a2030" stroke="#2a2030" stroke-width="7">
+<use xlink:href="#p1"/>
+</g>
+<g fill="#fff" stroke="#fff" stroke-width="7">
+<use xlink:href="#p1"/>
+</g>
+<use xlink:href="#p1" fill="#7fd39a"/>
+<use xlink:href="#p1" fill="#2a2030" opacity=".2"/>
+<g clip-path="url(#p2)">
+<use xlink:href="#p1" fill="#7fd39a" transform="translate(-3.2 -3.6)"/>
+</g>
+<use xlink:href="#p1" fill="none" stroke="#2a2030" stroke-width="2.6"/>
+<path d="M67 25.7 L30.3 78.1" fill="none" stroke="#2a2030" stroke-width="2.2"/>
+<path d="M53.1 29.3 C45.5 37.3 39.3 46.3 36.5 55.7" fill="none" stroke="#fff" stroke-width="3.4" opacity=".9"/>
+</svg>

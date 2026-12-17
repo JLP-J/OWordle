@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="216" height="216" class="art" viewBox="-4 -4 108 108" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true">
+<defs>
+<path id="p1" d="M44 13L56 13" fill="none"/>
+<path id="p2" d="M50 16C34 16 28 30 28 48L23 68L77 68L72 48C72 30 66 16 50 16Z"/>
+<clipPath id="p3">
+<use xlink:href="#p2"/>
+</clipPath>
+<circle id="p4" cx="50" cy="76" r="7"/>
+<clipPath id="p5">
+<use xlink:href="#p4"/>
+</clipPath>
+<path id="p6" d="M84 16 Q85.4 24.6 94 26 Q85.4 27.4 84 36 Q82.6 27.4 74 26 Q82.6 24.6 84 16Z"/>
+<clipPath id="p7">
+<use xlink:href="#p6"/>
+</clipPath>
+</defs>
+<g transform="translate(2.6 3)" opacity=".9" fill="#2a2030" stroke="#2a2030" stroke-width="7">
+<use xlink:href="#p1" stroke-width="12"/>
+<use xlink:href="#p2"/>
+<use xlink:href="#p4"/>
+<use xlink:href="#p6"/>
+</g>
+<g fill="#fff" stroke="#fff" stroke-width="7">
+<use xlink:href="#p1" stroke-width="12"/>
+<use xlink:href="#p2"/>
+<use xlink:href="#p4"/>
+<use xlink:href="#p6"/>
+</g>
+<use xlink:href="#p1" stroke="#2a2030" stroke-width="7.6"/>
+<use xlink:href="#p1" stroke="#f2c14e" stroke-width="5"/>
+<use xlink:href="#p2" fill="#f6e08b"/>
+<use xlink:href="#p2" fill="#2a2030" opacity=".2"/>
+<g clip-path="url(#p3)">
+<use xlink:href="#p2" fill="#f6e08b" transform="translate(-3.2 -3.6)"/>
+</g>
+<use xlink:href="#p2" fill="none" stroke="#2a2030" stroke-width="2.6"/>
+<use xlink:href="#p4" fill="#f2c14e"/>
+<use xlink:href="#p4" fill="#2a2030" opacity=".2"/>
+<g clip-path="url(#p5)">
+<use xlink:href="#p4" fill="#f2c14e" transform="translate(-1.2 -1.4)"/>
+</g>
+<use xlink:href="#p4" fill="none" stroke="#2a2030" stroke-width="2.6"/>
+<path d="M37 32C36 38 35 44 35 50" fill="none" stroke="#fff" stroke-width="3.4" opacity=".9"/>
+<use xlink:href="#p6" fill="#a9d4ff"/>
+<use xlink:href="#p6" fill="#2a2030" opacity=".2"/>
+<g clip-path="url(#p7)">
+<use xlink:href="#p6" fill="#a9d4ff" transform="translate(-1.8 -2)"/>
+</g>
+<use xlink:href="#p6" fill="none" stroke="#2a2030" stroke-width="2.6"/>
+</svg>

@@ -1,0 +1,212 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="216" height="216" class="art" viewBox="-4 -4 108 108" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true">
+<defs>
+<circle id="p1" cx="50" cy="17" r="6.5"/>
+<clipPath id="p2">
+<use xlink:href="#p1"/>
+</clipPath>
+<circle id="p3" cx="69.4" cy="23.3" r="6.5"/>
+<clipPath id="p4">
+<use xlink:href="#p3"/>
+</clipPath>
+<circle id="p5" cx="81.4" cy="39.8" r="6.5"/>
+<clipPath id="p6">
+<use xlink:href="#p5"/>
+</clipPath>
+<circle id="p7" cx="81.4" cy="60.2" r="6.5"/>
+<clipPath id="p8">
+<use xlink:href="#p7"/>
+</clipPath>
+<circle id="p9" cx="69.4" cy="76.7" r="6.5"/>
+<clipPath id="p10">
+<use xlink:href="#p9"/>
+</clipPath>
+<circle id="p11" cx="50" cy="83" r="6.5"/>
+<clipPath id="p12">
+<use xlink:href="#p11"/>
+</clipPath>
+<circle id="p13" cx="30.6" cy="76.7" r="6.5"/>
+<clipPath id="p14">
+<use xlink:href="#p13"/>
+</clipPath>
+<circle id="p15" cx="18.6" cy="60.2" r="6.5"/>
+<clipPath id="p16">
+<use xlink:href="#p15"/>
+</clipPath>
+<circle id="p17" cx="18.6" cy="39.8" r="6.5"/>
+<clipPath id="p18">
+<use xlink:href="#p17"/>
+</clipPath>
+<circle id="p19" cx="30.6" cy="23.3" r="6.5"/>
+<clipPath id="p20">
+<use xlink:href="#p19"/>
+</clipPath>
+<circle id="p21" cx="58" cy="36.1" r="4.5"/>
+<clipPath id="p22">
+<use xlink:href="#p21"/>
+</clipPath>
+<circle id="p23" cx="66" cy="50" r="4.5"/>
+<clipPath id="p24">
+<use xlink:href="#p23"/>
+</clipPath>
+<circle id="p25" cx="58" cy="63.9" r="4.5"/>
+<clipPath id="p26">
+<use xlink:href="#p25"/>
+</clipPath>
+<circle id="p27" cx="42" cy="63.9" r="4.5"/>
+<clipPath id="p28">
+<use xlink:href="#p27"/>
+</clipPath>
+<circle id="p29" cx="34" cy="50" r="4.5"/>
+<clipPath id="p30">
+<use xlink:href="#p29"/>
+</clipPath>
+<circle id="p31" cx="42" cy="36.1" r="4.5"/>
+<clipPath id="p32">
+<use xlink:href="#p31"/>
+</clipPath>
+<path id="p33" d="M50 41 Q51.3 48.7 59 50 Q51.3 51.3 50 59 Q48.7 51.3 41 50 Q48.7 48.7 50 41Z"/>
+<clipPath id="p34">
+<use xlink:href="#p33"/>
+</clipPath>
+</defs>
+<g transform="translate(2.6 3)" opacity=".9" fill="#2a2030" stroke="#2a2030" stroke-width="7">
+<use xlink:href="#p1"/>
+<use xlink:href="#p3"/>
+<use xlink:href="#p5"/>
+<use xlink:href="#p7"/>
+<use xlink:href="#p9"/>
+<use xlink:href="#p11"/>
+<use xlink:href="#p13"/>
+<use xlink:href="#p15"/>
+<use xlink:href="#p17"/>
+<use xlink:href="#p19"/>
+<use xlink:href="#p21"/>
+<use xlink:href="#p23"/>
+<use xlink:href="#p25"/>
+<use xlink:href="#p27"/>
+<use xlink:href="#p29"/>
+<use xlink:href="#p31"/>
+<use xlink:href="#p33"/>
+</g>
+<g fill="#fff" stroke="#fff" stroke-width="7">
+<use xlink:href="#p1"/>
+<use xlink:href="#p3"/>
+<use xlink:href="#p5"/>
+<use xlink:href="#p7"/>
+<use xlink:href="#p9"/>
+<use xlink:href="#p11"/>
+<use xlink:href="#p13"/>
+<use xlink:href="#p15"/>
+<use xlink:href="#p17"/>
+<use xlink:href="#p19"/>
+<use xlink:href="#p21"/>
+<use xlink:href="#p23"/>
+<use xlink:href="#p25"/>
+<use xlink:href="#p27"/>
+<use xlink:href="#p29"/>
+<use xlink:href="#p31"/>
+<use xlink:href="#p33"/>
+</g>
+<use xlink:href="#p1" fill="#ff8fbb"/>
+<use xlink:href="#p1" fill="#2a2030" opacity=".2"/>
+<g clip-path="url(#p2)">
+<use xlink:href="#p1" fill="#ff8fbb" transform="translate(-1.2 -1.3)"/>
+</g>
+<use xlink:href="#p1" fill="none" stroke="#2a2030" stroke-width="2.6"/>
+<use xlink:href="#p3" fill="#a9d4ff"/>
+<use xlink:href="#p3" fill="#2a2030" opacity=".2"/>
+<g clip-path="url(#p4)">
+<use xlink:href="#p3" fill="#a9d4ff" transform="translate(-1.2 -1.3)"/>
+</g>
+<use xlink:href="#p3" fill="none" stroke="#2a2030" stroke-width="2.6"/>
+<use xlink:href="#p5" fill="#f6e08b"/>
+<use xlink:href="#p5" fill="#2a2030" opacity=".2"/>
+<g clip-path="url(#p6)">
+<use xlink:href="#p5" fill="#f6e08b" transform="translate(-1.2 -1.3)"/>
+</g>
+<use xlink:href="#p5" fill="none" stroke="#2a2030" stroke-width="2.6"/>
+<use xlink:href="#p7" fill="#9fe2c6"/>
+<use xlink:href="#p7" fill="#2a2030" opacity=".2"/>
+<g clip-path="url(#p8)">
+<use xlink:href="#p7" fill="#9fe2c6" transform="translate(-1.2 -1.3)"/>
+</g>
+<use xlink:href="#p7" fill="none" stroke="#2a2030" stroke-width="2.6"/>
+<use xlink:href="#p9" fill="#c3a5ff"/>
+<use xlink:href="#p9" fill="#2a2030" opacity=".2"/>
+<g clip-path="url(#p10)">
+<use xlink:href="#p9" fill="#c3a5ff" transform="translate(-1.2 -1.3)"/>
+</g>
+<use xlink:href="#p9" fill="none" stroke="#2a2030" stroke-width="2.6"/>
+<use xlink:href="#p11" fill="#ff8fbb"/>
+<use xlink:href="#p11" fill="#2a2030" opacity=".2"/>
+<g clip-path="url(#p12)">
+<use xlink:href="#p11" fill="#ff8fbb" transform="translate(-1.2 -1.3)"/>
+</g>
+<use xlink:href="#p11" fill="none" stroke="#2a2030" stroke-width="2.6"/>
+<use xlink:href="#p13" fill="#a9d4ff"/>
+<use xlink:href="#p13" fill="#2a2030" opacity=".2"/>
+<g clip-path="url(#p14)">
+<use xlink:href="#p13" fill="#a9d4ff" transform="translate(-1.2 -1.3)"/>
+</g>
+<use xlink:href="#p13" fill="none" stroke="#2a2030" stroke-width="2.6"/>
+<use xlink:href="#p15" fill="#f6e08b"/>
+<use xlink:href="#p15" fill="#2a2030" opacity=".2"/>
+<g clip-path="url(#p16)">
+<use xlink:href="#p15" fill="#f6e08b" transform="translate(-1.2 -1.3)"/>
+</g>
+<use xlink:href="#p15" fill="none" stroke="#2a2030" stroke-width="2.6"/>
+<use xlink:href="#p17" fill="#9fe2c6"/>
+<use xlink:href="#p17" fill="#2a2030" opacity=".2"/>
+<g clip-path="url(#p18)">
+<use xlink:href="#p17" fill="#9fe2c6" transform="translate(-1.2 -1.3)"/>
+</g>
+<use xlink:href="#p17" fill="none" stroke="#2a2030" stroke-width="2.6"/>
+<use xlink:href="#p19" fill="#c3a5ff"/>
+<use xlink:href="#p19" fill="#2a2030" opacity=".2"/>
+<g clip-path="url(#p20)">
+<use xlink:href="#p19" fill="#c3a5ff" transform="translate(-1.2 -1.3)"/>
+</g>
+<use xlink:href="#p19" fill="none" stroke="#2a2030" stroke-width="2.6"/>
+<use xlink:href="#p21" fill="#c3a5ff"/>
+<use xlink:href="#p21" fill="#2a2030" opacity=".2"/>
+<g clip-path="url(#p22)">
+<use xlink:href="#p21" fill="#c3a5ff" transform="translate(-1.1 -1.3)"/>
+</g>
+<use xlink:href="#p21" fill="none" stroke="#2a2030" stroke-width="2.6"/>
+<use xlink:href="#p23" fill="#f6e08b"/>
+<use xlink:href="#p23" fill="#2a2030" opacity=".2"/>
+<g clip-path="url(#p24)">
+<use xlink:href="#p23" fill="#f6e08b" transform="translate(-1.1 -1.3)"/>
+</g>
+<use xlink:href="#p23" fill="none" stroke="#2a2030" stroke-width="2.6"/>
+<use xlink:href="#p25" fill="#ff8fbb"/>
+<use xlink:href="#p25" fill="#2a2030" opacity=".2"/>
+<g clip-path="url(#p26)">
+<use xlink:href="#p25" fill="#ff8fbb" transform="translate(-1.1 -1.3)"/>
+</g>
+<use xlink:href="#p25" fill="none" stroke="#2a2030" stroke-width="2.6"/>
+<use xlink:href="#p27" fill="#c3a5ff"/>
+<use xlink:href="#p27" fill="#2a2030" opacity=".2"/>
+<g clip-path="url(#p28)">
+<use xlink:href="#p27" fill="#c3a5ff" transform="translate(-1.1 -1.3)"/>
+</g>
+<use xlink:href="#p27" fill="none" stroke="#2a2030" stroke-width="2.6"/>
+<use xlink:href="#p29" fill="#f6e08b"/>
+<use xlink:href="#p29" fill="#2a2030" opacity=".2"/>
+<g clip-path="url(#p30)">
+<use xlink:href="#p29" fill="#f6e08b" transform="translate(-1.1 -1.3)"/>
+</g>
+<use xlink:href="#p29" fill="none" stroke="#2a2030" stroke-width="2.6"/>
+<use xlink:href="#p31" fill="#ff8fbb"/>
+<use xlink:href="#p31" fill="#2a2030" opacity=".2"/>
+<g clip-path="url(#p32)">
+<use xlink:href="#p31" fill="#ff8fbb" transform="translate(-1.1 -1.3)"/>
+</g>
+<use xlink:href="#p31" fill="none" stroke="#2a2030" stroke-width="2.6"/>
+<use xlink:href="#p33" fill="#f2c14e"/>
+<use xlink:href="#p33" fill="#2a2030" opacity=".2"/>
+<g clip-path="url(#p34)">
+<use xlink:href="#p33" fill="#f2c14e" transform="translate(-1.6 -1.8)"/>
+</g>
+<use xlink:href="#p33" fill="none" stroke="#2a2030" stroke-width="2.6"/>
+</svg>

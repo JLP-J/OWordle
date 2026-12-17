@@ -1,0 +1,93 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="216" height="216" class="art" viewBox="-4 -4 108 108" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true">
+<defs>
+<rect id="p1" x="12" y="12" width="76" height="76" rx="17"/>
+<clipPath id="p2">
+<use xlink:href="#p1"/>
+</clipPath>
+<clipPath id="p3">
+<rect x="12" y="12" width="76" height="76" rx="17"/>
+</clipPath>
+<path id="p4" d="M31 37L40 63L50 44L60 63L69 37" fill="none"/>
+</defs>
+<g transform="translate(2.6 3)" opacity=".9" fill="#2a2030" stroke="#2a2030" stroke-width="7">
+<use xlink:href="#p1"/>
+</g>
+<g fill="#fff" stroke="#fff" stroke-width="7">
+<use xlink:href="#p1"/>
+</g>
+<use xlink:href="#p1" fill="#c49a6c"/>
+<use xlink:href="#p1" fill="#2a2030" opacity=".2"/>
+<g clip-path="url(#p2)">
+<use xlink:href="#p1" fill="#c49a6c" transform="translate(-3.2 -3.6)"/>
+</g>
+<use xlink:href="#p1" fill="none" stroke="#2a2030" stroke-width="2.6"/>
+<g clip-path="url(#p3)">
+<svg x="12" y="12" width="76" height="76" viewBox="0 0 100 100" preserveAspectRatio="none" overflow="hidden" stroke-linecap="butt" stroke-linejoin="miter">
+<rect width="100" height="100" fill="#c49a6c"/>
+<g fill="#a8804f" fill-opacity=".6">
+<circle cx="7.2" cy="6" r="1.5"/>
+<circle cx="23.2" cy="6" r="1.5"/>
+<circle cx="39.2" cy="6" r="1.5"/>
+<circle cx="55.2" cy="6" r="1.5"/>
+<circle cx="71.2" cy="6" r="1.5"/>
+<circle cx="87.2" cy="6" r="1.5"/>
+<circle cx="15.2" cy="21" r="1.5"/>
+<circle cx="31.2" cy="21" r="1.5"/>
+<circle cx="47.2" cy="21" r="1.5"/>
+<circle cx="63.2" cy="21" r="1.5"/>
+<circle cx="79.2" cy="21" r="1.5"/>
+<circle cx="95.2" cy="21" r="1.5"/>
+<circle cx="7.199999999999999" cy="36" r="1.5"/>
+<circle cx="23.2" cy="36" r="1.5"/>
+<circle cx="39.2" cy="36" r="1.5"/>
+<circle cx="55.2" cy="36" r="1.5"/>
+<circle cx="71.2" cy="36" r="1.5"/>
+<circle cx="87.2" cy="36" r="1.5"/>
+<circle cx="15.2" cy="51" r="1.5"/>
+<circle cx="31.2" cy="51" r="1.5"/>
+<circle cx="47.2" cy="51" r="1.5"/>
+<circle cx="63.2" cy="51" r="1.5"/>
+<circle cx="79.2" cy="51" r="1.5"/>
+<circle cx="95.2" cy="51" r="1.5"/>
+<circle cx="7.200000000000003" cy="66" r="1.5"/>
+<circle cx="23.200000000000003" cy="66" r="1.5"/>
+<circle cx="39.2" cy="66" r="1.5"/>
+<circle cx="55.2" cy="66" r="1.5"/>
+<circle cx="71.2" cy="66" r="1.5"/>
+<circle cx="87.2" cy="66" r="1.5"/>
+<circle cx="15.200000000000003" cy="81" r="1.5"/>
+<circle cx="31.200000000000003" cy="81" r="1.5"/>
+<circle cx="47.2" cy="81" r="1.5"/>
+<circle cx="63.2" cy="81" r="1.5"/>
+<circle cx="79.2" cy="81" r="1.5"/>
+<circle cx="95.2" cy="81" r="1.5"/>
+<circle cx="7.200000000000003" cy="96" r="1.5"/>
+<circle cx="23.200000000000003" cy="96" r="1.5"/>
+<circle cx="39.2" cy="96" r="1.5"/>
+<circle cx="55.2" cy="96" r="1.5"/>
+<circle cx="71.2" cy="96" r="1.5"/>
+<circle cx="87.2" cy="96" r="1.5"/>
+</g>
+<g fill="#8a6a42" stroke="#8a6a42" stroke-width="1.6" stroke-linejoin="round">
+<rect x="74" y="-1" width="10" height="102"/>
+<rect x="-1" y="14" width="102" height="10"/>
+</g>
+<g fill="#f4e9d4">
+<rect x="74" y="-1" width="10" height="102"/>
+<rect x="-1" y="14" width="102" height="10"/>
+</g>
+<g fill="#8a6a42" stroke="#8a6a42" stroke-width="1.8" stroke-linejoin="round">
+<path d="M79 15.6L81.2 15.9C84.5 9.5 92 5.5 95.2 9.2C97.8 12.4 95 19.2 87.5 20.2C85 20.5 83 20.8 82.3 21.3C84.5 25 87.2 29.5 90 33.4L86.8 32.4L84.8 35.6C83 31.8 81 27.6 79 24.6C77 27.6 75 31.8 73.2 35.6L71.2 32.4L68 33.4C70.8 29.5 73.5 25 75.7 21.3C75 20.8 73 20.5 70.5 20.2C63 19.2 60.2 12.4 62.8 9.2C66 5.5 73.5 9.5 76.8 15.9Z"/>
+</g>
+<g fill="#f4e9d4">
+<path d="M79 15.6L81.2 15.9C84.5 9.5 92 5.5 95.2 9.2C97.8 12.4 95 19.2 87.5 20.2C85 20.5 83 20.8 82.3 21.3C84.5 25 87.2 29.5 90 33.4L86.8 32.4L84.8 35.6C83 31.8 81 27.6 79 24.6C77 27.6 75 31.8 73.2 35.6L71.2 32.4L68 33.4C70.8 29.5 73.5 25 75.7 21.3C75 20.8 73 20.5 70.5 20.2C63 19.2 60.2 12.4 62.8 9.2C66 5.5 73.5 9.5 76.8 15.9Z"/>
+</g>
+<g fill="none" stroke="#8a6a42" stroke-width=".8" stroke-linecap="round">
+<path d="M81.6 17.2C85 13.5 89.5 11.5 92.5 12.2M76.4 17.2C73 13.5 68.5 11.5 65.5 12.2M76.6 16.4C76.1 18.2 76.2 20 76.9 21.6M81.4 16.4C81.9 18.2 81.8 20 81.1 21.6"/>
+</g>
+</svg>
+</g>
+<use xlink:href="#p4" stroke="#2a2030" stroke-width="8.6"/>
+<use xlink:href="#p4" stroke="#2e1c0c" stroke-width="6"/>
+<path d="M21 34C21 26 26 21 33 21" fill="none" stroke="#fff" stroke-width="3.4" opacity=".9"/>
+</svg>

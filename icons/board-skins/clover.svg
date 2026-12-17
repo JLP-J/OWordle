@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="216" height="216" class="art" viewBox="-4 -4 108 108" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true">
+<defs>
+<rect id="p1" x="12" y="12" width="76" height="76" rx="17"/>
+<clipPath id="p2">
+<use xlink:href="#p1"/>
+</clipPath>
+<clipPath id="p3">
+<rect x="12" y="12" width="76" height="76" rx="17"/>
+</clipPath>
+<path id="p4" d="M31 37L40 63L50 44L60 63L69 37" fill="none"/>
+</defs>
+<g transform="translate(2.6 3)" opacity=".9" fill="#2a2030" stroke="#2a2030" stroke-width="7">
+<use xlink:href="#p1"/>
+</g>
+<g fill="#fff" stroke="#fff" stroke-width="7">
+<use xlink:href="#p1"/>
+</g>
+<use xlink:href="#p1" fill="#2f7d52"/>
+<use xlink:href="#p1" fill="#2a2030" opacity=".2"/>
+<g clip-path="url(#p2)">
+<use xlink:href="#p1" fill="#2f7d52" transform="translate(-3.2 -3.6)"/>
+</g>
+<use xlink:href="#p1" fill="none" stroke="#2a2030" stroke-width="2.6"/>
+<g clip-path="url(#p3)">
+<svg x="12" y="12" width="76" height="76" viewBox="0 0 100 100" preserveAspectRatio="none" overflow="hidden" stroke-linecap="butt" stroke-linejoin="miter">
+<rect width="100" height="100" fill="#2f7d52"/>
+<g transform="translate(21 20) rotate(-20) scale(8)">
+<mask id="q1s0" maskUnits="userSpaceOnUse" x="-2" y="-2" width="4" height="4">
+<rect x="-2" y="-2" width="4" height="4" fill="#fff"/>
+<path d="M0 0C-.1 -.35 -.55 -.45 -.55 -.75C-.55 -1 -.2 -1.05 0 -.82C.2 -1.05 .55 -1 .55 -.75C.55 -.45 .1 -.35 0 0Z" transform="rotate(0)" fill="#000"/>
+<path d="M0 0C-.1 -.35 -.55 -.45 -.55 -.75C-.55 -1 -.2 -1.05 0 -.82C.2 -1.05 .55 -1 .55 -.75C.55 -.45 .1 -.35 0 0Z" transform="rotate(120)" fill="#000"/>
+<path d="M0 0C-.1 -.35 -.55 -.45 -.55 -.75C-.55 -1 -.2 -1.05 0 -.82C.2 -1.05 .55 -1 .55 -.75C.55 -.45 .1 -.35 0 0Z" transform="rotate(240)" fill="#000"/>
+</mask>
+<path d="M0 0Q-.12 .55 .12 1" fill="none" stroke="#d8f0b0" stroke-opacity="1" stroke-width="0.2" stroke-linecap="round" mask="url(#q1s0)"/>
+<path d="M0 0C-.1 -.35 -.55 -.45 -.55 -.75C-.55 -1 -.2 -1.05 0 -.82C.2 -1.05 .55 -1 .55 -.75C.55 -.45 .1 -.35 0 0Z" transform="rotate(0)" fill="#a6e38a"/>
+<path d="M0 0C-.1 -.35 -.55 -.45 -.55 -.75C-.55 -1 -.2 -1.05 0 -.82C.2 -1.05 .55 -1 .55 -.75C.55 -.45 .1 -.35 0 0Z" transform="rotate(120)" fill="#a6e38a"/>
+<path d="M0 0C-.1 -.35 -.55 -.45 -.55 -.75C-.55 -1 -.2 -1.05 0 -.82C.2 -1.05 .55 -1 .55 -.75C.55 -.45 .1 -.35 0 0Z" transform="rotate(240)" fill="#a6e38a"/>
+<circle r=".12" fill="#d8f0b0"/>
+</g>
+<g transform="translate(80 79) rotate(160) scale(9)">
+<mask id="q1s1" maskUnits="userSpaceOnUse" x="-2" y="-2" width="4" height="4">
+<rect x="-2" y="-2" width="4" height="4" fill="#fff"/>
+<path d="M0 0C-.1 -.35 -.55 -.45 -.55 -.75C-.55 -1 -.2 -1.05 0 -.82C.2 -1.05 .55 -1 .55 -.75C.55 -.45 .1 -.35 0 0Z" transform="rotate(0)" fill="#000"/>
+<path d="M0 0C-.1 -.35 -.55 -.45 -.55 -.75C-.55 -1 -.2 -1.05 0 -.82C.2 -1.05 .55 -1 .55 -.75C.55 -.45 .1 -.35 0 0Z" transform="rotate(120)" fill="#000"/>
+<path d="M0 0C-.1 -.35 -.55 -.45 -.55 -.75C-.55 -1 -.2 -1.05 0 -.82C.2 -1.05 .55 -1 .55 -.75C.55 -.45 .1 -.35 0 0Z" transform="rotate(240)" fill="#000"/>
+</mask>
+<path d="M0 0Q-.12 .55 .12 1" fill="none" stroke="#d8f0b0" stroke-opacity="1" stroke-width="0.2" stroke-linecap="round" mask="url(#q1s1)"/>
+<path d="M0 0C-.1 -.35 -.55 -.45 -.55 -.75C-.55 -1 -.2 -1.05 0 -.82C.2 -1.05 .55 -1 .55 -.75C.55 -.45 .1 -.35 0 0Z" transform="rotate(0)" fill="#a6e38a"/>
+<path d="M0 0C-.1 -.35 -.55 -.45 -.55 -.75C-.55 -1 -.2 -1.05 0 -.82C.2 -1.05 .55 -1 .55 -.75C.55 -.45 .1 -.35 0 0Z" transform="rotate(120)" fill="#a6e38a"/>
+<path d="M0 0C-.1 -.35 -.55 -.45 -.55 -.75C-.55 -1 -.2 -1.05 0 -.82C.2 -1.05 .55 -1 .55 -.75C.55 -.45 .1 -.35 0 0Z" transform="rotate(240)" fill="#a6e38a"/>
+<circle r=".12" fill="#d8f0b0"/>
+</g>
+<g transform="translate(82 18) rotate(40) scale(5.5)">
+<mask id="q1s2" maskUnits="userSpaceOnUse" x="-2" y="-2" width="4" height="4">
+<rect x="-2" y="-2" width="4" height="4" fill="#fff"/>
+<path d="M0 0C-.1 -.35 -.55 -.45 -.55 -.75C-.55 -1 -.2 -1.05 0 -.82C.2 -1.05 .55 -1 .55 -.75C.55 -.45 .1 -.35 0 0Z" transform="rotate(0)" fill="#000"/>
+<path d="M0 0C-.1 -.35 -.55 -.45 -.55 -.75C-.55 -1 -.2 -1.05 0 -.82C.2 -1.05 .55 -1 .55 -.75C.55 -.45 .1 -.35 0 0Z" transform="rotate(120)" fill="#000"/>
+<path d="M0 0C-.1 -.35 -.55 -.45 -.55 -.75C-.55 -1 -.2 -1.05 0 -.82C.2 -1.05 .55 -1 .55 -.75C.55 -.45 .1 -.35 0 0Z" transform="rotate(240)" fill="#000"/>
+</mask>
+<path d="M0 0Q-.12 .55 .12 1" fill="none" stroke="#d8f0b0" stroke-opacity="1" stroke-width="0.3" stroke-linecap="round" mask="url(#q1s2)"/>
+<path d="M0 0C-.1 -.35 -.55 -.45 -.55 -.75C-.55 -1 -.2 -1.05 0 -.82C.2 -1.05 .55 -1 .55 -.75C.55 -.45 .1 -.35 0 0Z" transform="rotate(0)" fill="#a6e38a"/>
+<path d="M0 0C-.1 -.35 -.55 -.45 -.55 -.75C-.55 -1 -.2 -1.05 0 -.82C.2 -1.05 .55 -1 .55 -.75C.55 -.45 .1 -.35 0 0Z" transform="rotate(120)" fill="#a6e38a"/>
+<path d="M0 0C-.1 -.35 -.55 -.45 -.55 -.75C-.55 -1 -.2 -1.05 0 -.82C.2 -1.05 .55 -1 .55 -.75C.55 -.45 .1 -.35 0 0Z" transform="rotate(240)" fill="#a6e38a"/>
+<circle r=".12" fill="#d8f0b0"/>
+</g>
+<g transform="translate(18 82) rotate(200) scale(5.5)">
+<mask id="q1s3" maskUnits="userSpaceOnUse" x="-2" y="-2" width="4" height="4">
+<rect x="-2" y="-2" width="4" height="4" fill="#fff"/>
+<path d="M0 0C-.1 -.35 -.55 -.45 -.55 -.75C-.55 -1 -.2 -1.05 0 -.82C.2 -1.05 .55 -1 .55 -.75C.55 -.45 .1 -.35 0 0Z" transform="rotate(0)" fill="#000"/>
+<path d="M0 0C-.1 -.35 -.55 -.45 -.55 -.75C-.55 -1 -.2 -1.05 0 -.82C.2 -1.05 .55 -1 .55 -.75C.55 -.45 .1 -.35 0 0Z" transform="rotate(120)" fill="#000"/>
+<path d="M0 0C-.1 -.35 -.55 -.45 -.55 -.75C-.55 -1 -.2 -1.05 0 -.82C.2 -1.05 .55 -1 .55 -.75C.55 -.45 .1 -.35 0 0Z" transform="rotate(240)" fill="#000"/>
+</mask>
+<path d="M0 0Q-.12 .55 .12 1" fill="none" stroke="#d8f0b0" stroke-opacity="1" stroke-width="0.3" stroke-linecap="round" mask="url(#q1s3)"/>
+<path d="M0 0C-.1 -.35 -.55 -.45 -.55 -.75C-.55 -1 -.2 -1.05 0 -.82C.2 -1.05 .55 -1 .55 -.75C.55 -.45 .1 -.35 0 0Z" transform="rotate(0)" fill="#a6e38a"/>
+<path d="M0 0C-.1 -.35 -.55 -.45 -.55 -.75C-.55 -1 -.2 -1.05 0 -.82C.2 -1.05 .55 -1 .55 -.75C.55 -.45 .1 -.35 0 0Z" transform="rotate(120)" fill="#a6e38a"/>
+<path d="M0 0C-.1 -.35 -.55 -.45 -.55 -.75C-.55 -1 -.2 -1.05 0 -.82C.2 -1.05 .55 -1 .55 -.75C.55 -.45 .1 -.35 0 0Z" transform="rotate(240)" fill="#a6e38a"/>
+<circle r=".12" fill="#d8f0b0"/>
+</g>
+</svg>
+</g>
+<use xlink:href="#p4" stroke="#2a2030" stroke-width="8.6"/>
+<use xlink:href="#p4" stroke="#1f4d26" stroke-width="6"/>
+<path d="M21 34C21 26 26 21 33 21" fill="none" stroke="#fff" stroke-width="3.4" opacity=".9"/>
+</svg>

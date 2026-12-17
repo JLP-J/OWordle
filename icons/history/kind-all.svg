@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="216" height="216" class="art" viewBox="-4 -4 108 108" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true">
+<defs>
+<path id="p1" d="M7.2 28 L47.7 16.4 L64.8 76 L24.3 87.6 Z"/>
+<clipPath id="p2">
+<use xlink:href="#p1"/>
+</clipPath>
+<path id="p3" d="M32 18.3 L74.1 19.8 L72 81.7 L29.9 80.2 Z"/>
+<clipPath id="p4">
+<use xlink:href="#p3"/>
+</clipPath>
+<path id="p5" d="M55.5 18 L95.6 31 L76.5 90 L36.4 77 Z"/>
+<clipPath id="p6">
+<use xlink:href="#p5"/>
+</clipPath>
+<path id="p7" d="M67,41 Q69.2,50.9 79.4,50 Q70.6,55.2 74.6,64.5 Q67,57.8 59.4,64.5 Q63.4,55.2 54.6,50 Q64.8,50.9 67,41Z"/>
+<clipPath id="p8">
+<use xlink:href="#p7"/>
+</clipPath>
+</defs>
+<g transform="translate(2.6 3)" opacity=".9" fill="#2a2030" stroke="#2a2030" stroke-width="7">
+<use xlink:href="#p1"/>
+<use xlink:href="#p3"/>
+<use xlink:href="#p5"/>
+</g>
+<g fill="#fff" stroke="#fff" stroke-width="7">
+<use xlink:href="#p1"/>
+<use xlink:href="#p3"/>
+<use xlink:href="#p5"/>
+</g>
+<use xlink:href="#p1" fill="#c3a5ff"/>
+<use xlink:href="#p1" fill="#2a2030" opacity=".2"/>
+<g clip-path="url(#p2)">
+<use xlink:href="#p1" fill="#c3a5ff" transform="translate(-3.2 -3.6)"/>
+</g>
+<use xlink:href="#p1" fill="none" stroke="#2a2030" stroke-width="2.6"/>
+<use xlink:href="#p3" fill="#a9d4ff"/>
+<use xlink:href="#p3" fill="#2a2030" opacity=".2"/>
+<g clip-path="url(#p4)">
+<use xlink:href="#p3" fill="#a9d4ff" transform="translate(-3.2 -3.6)"/>
+</g>
+<use xlink:href="#p3" fill="none" stroke="#2a2030" stroke-width="2.6"/>
+<use xlink:href="#p5" fill="#fff1dc"/>
+<use xlink:href="#p5" fill="#2a2030" opacity=".2"/>
+<g clip-path="url(#p6)">
+<use xlink:href="#p5" fill="#fff1dc" transform="translate(-3.2 -3.6)"/>
+</g>
+<use xlink:href="#p5" fill="none" stroke="#2a2030" stroke-width="2.6"/>
+<use xlink:href="#p7" fill="#f2c14e"/>
+<use xlink:href="#p7" fill="#2a2030" opacity=".2"/>
+<g clip-path="url(#p8)">
+<use xlink:href="#p7" fill="#f2c14e" transform="translate(-2.1 -2.3)"/>
+</g>
+<use xlink:href="#p7" fill="none" stroke="#2a2030" stroke-width="2.6"/>
+<path d="M61.1 28.9 L75.3 33.5" fill="none" stroke="#fff" stroke-width="3.4" opacity=".9"/>
+</svg>

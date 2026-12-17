@@ -1,0 +1,26 @@
+# O'Wordle: the 2-letter words
+#
+# Each word is in quotes, with a comma between words: "AB", "AD". Put a new word anywhere in its part.
+# (The game reads any word of the right length, so a missing comma or quote doesn't matter, and capitals or
+# small letters both work.) Anything after a # is a note, and is skipped.
+#
+# [ANSWERS]  the words a game can pick as its hidden word. You can type them as guesses too.
+# [GUESSES]  the other words you're allowed to type. They are never the answer.
+#
+# Adding or taking out a GUESS is always safe.
+# The ANSWERS are different: each puzzle is picked by its place in this list. Adding, taking out or moving
+# an answer gives every Seeded puzzle code of 2 letters a different word from then on. So change the answers only when you mean to.
+#
+# After changing this file, raise the version at the top of index.html, as for any update.
+
+[ANSWERS]
+"AB", "AD", "AH", "AM", "AN", "AS", "AT", "AW", "AX", "BE", "BI", "BY", "DO", "EH", "EX", "GO",
+"HA", "HE", "HI", "HM", "HO", "ID", "IF", "IN", "IS", "IT", "LA", "LO", "MA", "ME", "MY", "NO",
+"OF", "OH", "OK", "ON", "OP", "OR", "OW", "OX", "OY", "PA", "PI", "RE", "SO", "TA", "TO", "UH",
+"UM", "UN", "UP", "US", "WE", "YA", "YE", "YO"
+
+[GUESSES]
+"AG", "AI", "AL", "AR", "AY", "BA", "CH", "DE", "DI", "EA", "ED", "EL", "EM", "EN", "ER", "ES",
+"ET", "FA", "FE", "GI", "IO", "JA", "JO", "KA", "KI", "KY", "LI", "MI", "MO", "MU", "NA", "NE",
+"NU", "OB", "OD", "OE", "OI", "OM", "OO", "OS", "PE", "PO", "QI", "SH", "SI", "ST", "TE", "TI",
+"UR", "UT", "WO", "XI", "XU"

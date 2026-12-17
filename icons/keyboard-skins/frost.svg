@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="216" height="216" class="art" viewBox="-4 -4 108 108" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true">
+<defs>
+<path id="p1" d="M29 16L71 16Q88 16 88 33L88 75Q88 92 71 92L70 92L66 101L62 92L57 92L51.5 104L46 92L38 92L34.5 99.5L31 92L29 92Q12 92 12 75L12 33Q12 16 29 16Z"/>
+<clipPath id="p2">
+<use xlink:href="#p1"/>
+</clipPath>
+<rect id="p3" x="12" y="12" width="76" height="76" rx="17"/>
+<clipPath id="p4">
+<use xlink:href="#p3"/>
+</clipPath>
+<path id="p5" d="M31 37L40 63L50 44L60 63L69 37" fill="none"/>
+</defs>
+<g transform="translate(2.6 3)" opacity=".9" fill="#2a2030" stroke="#2a2030" stroke-width="7">
+<use xlink:href="#p1"/>
+</g>
+<g fill="#fff" stroke="#fff" stroke-width="7">
+<use xlink:href="#p1"/>
+</g>
+<use xlink:href="#p1" fill="#a9d4ef"/>
+<use xlink:href="#p1" fill="#2a2030" opacity=".2"/>
+<g clip-path="url(#p2)">
+<use xlink:href="#p1" fill="#a9d4ef" transform="translate(-3.2 -3.6)"/>
+</g>
+<use xlink:href="#p1" fill="none" stroke="#2a2030" stroke-width="2.6"/>
+<path d="M49.4 94.5L50.6 99.5" fill="none" stroke="#fff" stroke-width="1.8" opacity=".9"/>
+<path d="M64.2 94.2L65 97.6" fill="none" stroke="#fff" stroke-width="1.5" opacity=".9"/>
+<path d="M33.2 94L33.8 96.8" fill="none" stroke="#fff" stroke-width="1.3" opacity=".9"/>
+<g transform="translate(7.9 4.9) scale(0.842)">
+<g transform="translate(2.6 3)" opacity=".9" fill="#2a2030" stroke="#2a2030" stroke-width="7">
+</g>
+<g fill="#fff" stroke="#fff" stroke-width="7">
+</g>
+<use xlink:href="#p3" fill="#e4f2fb"/>
+<use xlink:href="#p3" fill="#2a2030" opacity=".2"/>
+<g clip-path="url(#p4)">
+<use xlink:href="#p3" fill="#e4f2fb" transform="translate(-3.2 -3.6)"/>
+</g>
+<use xlink:href="#p3" fill="none" stroke="#2a2030" stroke-width="2.6"/>
+<path d="M12 26L88 26L88 30L84 30Q81 31 80 40Q79 31 74 30L70 30Q66 31 64 50Q62 31 58 30L50 30Q47 31 46 40Q45 31 42 30L36 30Q31 31 30 54Q29 31 24 30L18 30Q15 31 14 38Q13 31 12 30Z" fill="#86c4ea"/>
+<path d="M12 29Q12 12 29 12L71 12Q88 12 88 29L88 31Q70 28 50 32Q30 28 12 31Z" fill="#f4fbff"/>
+<path d="M16 21Q50 24 84 20" fill="none" stroke="#b7d3e6" stroke-width="1"/>
+<use xlink:href="#p5" stroke="#2a2030" stroke-width="8.6"/>
+<use xlink:href="#p5" stroke="#433b55" stroke-width="6"/>
+<path d="M21 34C21 26 26 21 33 21" fill="none" stroke="#fff" stroke-width="3.4" opacity=".9"/>
+</g>
+</svg>

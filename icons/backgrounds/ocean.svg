@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="216" height="216" class="art" viewBox="-4 -4 108 108" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true">
+<defs>
+<rect id="p1" x="10" y="10" width="80" height="80" rx="20"/>
+<clipPath id="p2">
+<use xlink:href="#p1"/>
+</clipPath>
+<linearGradient id="p3" x1="50%" y1="100%" x2="50%" y2="0%">
+<stop offset="0%" stop-color="#96bcfd"/>
+<stop offset="100%" stop-color="#c4eefb"/>
+</linearGradient>
+<path id="p4" d="M22 54C32 44 40 44 46 52C52 60 62 60 70 50" fill="none"/>
+<path id="p5" d="M28 70C38 60 46 60 52 68C58 76 68 76 76 66" fill="none"/>
+</defs>
+<g transform="translate(2.6 3)" opacity=".9" fill="#2a2030" stroke="#2a2030" stroke-width="7">
+<use xlink:href="#p1"/>
+</g>
+<g fill="#fff" stroke="#fff" stroke-width="7">
+<use xlink:href="#p1"/>
+</g>
+<use xlink:href="#p1" fill="url(#p3)"/>
+<use xlink:href="#p1" fill="#2a2030" opacity=".2"/>
+<g clip-path="url(#p2)">
+<use xlink:href="#p1" fill="url(#p3)" transform="translate(-3.2 -3.6)"/>
+</g>
+<use xlink:href="#p1" fill="none" stroke="#2a2030" stroke-width="2.6"/>
+<path d="M19 34C19 25 24 19 33 19" fill="none" stroke="#fff" stroke-width="3.6" opacity=".9"/>
+<use xlink:href="#p4" stroke="#2a2030" stroke-width="8.6"/>
+<use xlink:href="#p4" stroke="#fffaf2" stroke-width="6"/>
+<use xlink:href="#p5" stroke="#2a2030" stroke-width="8.6"/>
+<use xlink:href="#p5" stroke="#fffaf2" stroke-width="6"/>
+</svg>

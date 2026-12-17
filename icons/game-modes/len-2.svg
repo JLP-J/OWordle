@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="216" height="216" class="art" viewBox="-4 -4 108 108" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true">
+<defs>
+<rect id="p1" x="10" y="10" width="80" height="80" rx="20"/>
+<clipPath id="p2">
+<use xlink:href="#p1"/>
+</clipPath>
+</defs>
+<g transform="translate(2.6 3)" opacity=".9" fill="#2a2030" stroke="#2a2030" stroke-width="7">
+<use xlink:href="#p1"/>
+</g>
+<g fill="#fff" stroke="#fff" stroke-width="7">
+<use xlink:href="#p1"/>
+</g>
+<use xlink:href="#p1" fill="#9fe2c6"/>
+<use xlink:href="#p1" fill="#2a2030" opacity=".2"/>
+<g clip-path="url(#p2)">
+<use xlink:href="#p1" fill="#9fe2c6" transform="translate(-3.2 -3.6)"/>
+</g>
+<use xlink:href="#p1" fill="none" stroke="#2a2030" stroke-width="2.6"/>
+<path d="M19 34C19 25 24 19 33 19" fill="none" stroke="#fff" stroke-width="3.6" opacity=".9"/>
+<g aria-label="2">
+<path d="M33.86 77.43V70.35L49.32 56.44Q52.11 53.94 53.53 52.27Q54.94 50.6 55.45 49.29Q55.96 47.98 55.96 46.56V46.5Q55.96 44.85 55.18 43.59Q54.4 42.32 53.02 41.6Q51.64 40.88 49.84 40.88Q47.78 40.88 46.23 41.7Q44.67 42.53 43.79 43.96Q42.92 45.39 42.84 47.23L42.82 47.54H33.27V47.28Q33.27 43.05 35.4 39.83Q37.53 36.6 41.27 34.79Q45 32.98 49.81 32.98Q54.66 32.98 58.31 34.61Q61.95 36.25 63.98 39.16Q66.01 42.06 66.01 45.89V45.95Q66.01 48.68 65.05 50.94Q64.09 53.2 61.91 55.63Q59.73 58.06 56.04 61.33L43.17 72.61L47.3 65.53V72.61L43.19 69.36H66.6V77.43Z" fill="none" stroke="#2a2030" stroke-width="6" stroke-linejoin="round"/>
+<path d="M33.86 77.43V70.35L49.32 56.44Q52.11 53.94 53.53 52.27Q54.94 50.6 55.45 49.29Q55.96 47.98 55.96 46.56V46.5Q55.96 44.85 55.18 43.59Q54.4 42.32 53.02 41.6Q51.64 40.88 49.84 40.88Q47.78 40.88 46.23 41.7Q44.67 42.53 43.79 43.96Q42.92 45.39 42.84 47.23L42.82 47.54H33.27V47.28Q33.27 43.05 35.4 39.83Q37.53 36.6 41.27 34.79Q45 32.98 49.81 32.98Q54.66 32.98 58.31 34.61Q61.95 36.25 63.98 39.16Q66.01 42.06 66.01 45.89V45.95Q66.01 48.68 65.05 50.94Q64.09 53.2 61.91 55.63Q59.73 58.06 56.04 61.33L43.17 72.61L47.3 65.53V72.61L43.19 69.36H66.6V77.43Z" fill="#fffafb"/>
+</g>
+</svg>

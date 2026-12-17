@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="216" height="216" class="art" viewBox="-4 -4 108 108" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true">
+<defs>
+<rect id="p1" x="10" y="10" width="80" height="80" rx="20"/>
+<clipPath id="p2">
+<use xlink:href="#p1"/>
+</clipPath>
+</defs>
+<g transform="translate(2.6 3)" opacity=".9" fill="#2a2030" stroke="#2a2030" stroke-width="7">
+<use xlink:href="#p1"/>
+</g>
+<g fill="#fff" stroke="#fff" stroke-width="7">
+<use xlink:href="#p1"/>
+</g>
+<use xlink:href="#p1" fill="#c3a5ff"/>
+<use xlink:href="#p1" fill="#2a2030" opacity=".2"/>
+<g clip-path="url(#p2)">
+<use xlink:href="#p1" fill="#c3a5ff" transform="translate(-3.2 -3.6)"/>
+</g>
+<use xlink:href="#p1" fill="none" stroke="#2a2030" stroke-width="2.6"/>
+<path d="M19 34C19 25 24 19 33 19" fill="none" stroke="#fff" stroke-width="3.6" opacity=".9"/>
+<g aria-label="4">
+<path d="M53.25 77.43V69.78H31.61V61.26Q33.29 58.51 34.99 55.76Q36.69 53 38.4 50.26Q40.1 47.51 41.79 44.76Q43.49 42 45.19 39.25Q46.89 36.49 48.57 33.75H63.08V61.63H68.71V69.78H63.08V77.43ZM40.41 61.97H53.5V41.01H53.27Q51.98 43.08 50.7 45.15Q49.42 47.21 48.14 49.27Q46.86 51.34 45.56 53.41Q44.26 55.49 42.98 57.56Q41.7 59.62 40.41 61.69Z" fill="none" stroke="#2a2030" stroke-width="6" stroke-linejoin="round"/>
+<path d="M53.25 77.43V69.78H31.61V61.26Q33.29 58.51 34.99 55.76Q36.69 53 38.4 50.26Q40.1 47.51 41.79 44.76Q43.49 42 45.19 39.25Q46.89 36.49 48.57 33.75H63.08V61.63H68.71V69.78H63.08V77.43ZM40.41 61.97H53.5V41.01H53.27Q51.98 43.08 50.7 45.15Q49.42 47.21 48.14 49.27Q46.86 51.34 45.56 53.41Q44.26 55.49 42.98 57.56Q41.7 59.62 40.41 61.69Z" fill="#fffafb"/>
+</g>
+</svg>

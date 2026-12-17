@@ -1,0 +1,109 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="216" height="216" class="art" viewBox="-4 -4 108 108" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true">
+<defs>
+<path id="p1" d="M12 29Q12 12 29 12L46.2 12L36.3 37.8L12 33.3Z"/>
+<clipPath id="p2">
+<use xlink:href="#p1"/>
+</clipPath>
+<path id="p3" d="M46.2 12L71 12Q88 12 88 29L88 33.3L62.2 43.9L36.3 37.8Z"/>
+<clipPath id="p4">
+<use xlink:href="#p3"/>
+</clipPath>
+<path id="p5" d="M12 33.3L36.3 37.8L40.9 65.2L12 59.1Z"/>
+<clipPath id="p6">
+<use xlink:href="#p5"/>
+</clipPath>
+<path id="p7" d="M36.3 37.8L62.2 43.9L40.9 65.2Z"/>
+<clipPath id="p8">
+<use xlink:href="#p7"/>
+</clipPath>
+<path id="p9" d="M62.2 43.9L88 33.3L88 65.2L71.3 68.2Z"/>
+<clipPath id="p10">
+<use xlink:href="#p9"/>
+</clipPath>
+<path id="p11" d="M40.9 65.2L62.2 43.9L71.3 68.2L56.1 88Z"/>
+<clipPath id="p12">
+<use xlink:href="#p11"/>
+</clipPath>
+<path id="p13" d="M12 59.1L40.9 65.2L56.1 88L29 88Q12 88 12 71Z"/>
+<clipPath id="p14">
+<use xlink:href="#p13"/>
+</clipPath>
+<path id="p15" d="M71.3 68.2L88 65.2L88 71Q88 88 71 88L56.1 88Z"/>
+<clipPath id="p16">
+<use xlink:href="#p15"/>
+</clipPath>
+<path id="p17" d="M31 37L40 63L50 44L60 63L69 37" fill="none"/>
+</defs>
+<g transform="translate(2.6 3)" opacity=".9" fill="#2a2030" stroke="#2a2030" stroke-width="7">
+<use xlink:href="#p1"/>
+<use xlink:href="#p3"/>
+<use xlink:href="#p5"/>
+<use xlink:href="#p7"/>
+<use xlink:href="#p9"/>
+<use xlink:href="#p11"/>
+<use xlink:href="#p13"/>
+<use xlink:href="#p15"/>
+</g>
+<g fill="#fff" stroke="#fff" stroke-width="7">
+<use xlink:href="#p1"/>
+<use xlink:href="#p3"/>
+<use xlink:href="#p5"/>
+<use xlink:href="#p7"/>
+<use xlink:href="#p9"/>
+<use xlink:href="#p11"/>
+<use xlink:href="#p13"/>
+<use xlink:href="#p15"/>
+</g>
+<use xlink:href="#p1" fill="#4f8fd6"/>
+<use xlink:href="#p1" fill="#2a2030" opacity=".2"/>
+<g clip-path="url(#p2)">
+<use xlink:href="#p1" fill="#4f8fd6" transform="translate(-2.3 -2.6)"/>
+</g>
+<use xlink:href="#p1" fill="none" stroke="#2a2030" stroke-width="2.6"/>
+<use xlink:href="#p3" fill="#6cc1a0"/>
+<use xlink:href="#p3" fill="#2a2030" opacity=".2"/>
+<g clip-path="url(#p4)">
+<use xlink:href="#p3" fill="#6cc1a0" transform="translate(-2.8 -3.2)"/>
+</g>
+<use xlink:href="#p3" fill="none" stroke="#2a2030" stroke-width="2.6"/>
+<use xlink:href="#p5" fill="#f2c14e"/>
+<use xlink:href="#p5" fill="#2a2030" opacity=".2"/>
+<g clip-path="url(#p6)">
+<use xlink:href="#p5" fill="#f2c14e" transform="translate(-2.6 -2.9)"/>
+</g>
+<use xlink:href="#p5" fill="none" stroke="#2a2030" stroke-width="2.6"/>
+<use xlink:href="#p7" fill="#a77bd1"/>
+<use xlink:href="#p7" fill="#2a2030" opacity=".2"/>
+<g clip-path="url(#p8)">
+<use xlink:href="#p7" fill="#a77bd1" transform="translate(-2.3 -2.6)"/>
+</g>
+<use xlink:href="#p7" fill="none" stroke="#2a2030" stroke-width="2.6"/>
+<use xlink:href="#p9" fill="#ec7d6f"/>
+<use xlink:href="#p9" fill="#2a2030" opacity=".2"/>
+<g clip-path="url(#p10)">
+<use xlink:href="#p9" fill="#ec7d6f" transform="translate(-2.3 -2.6)"/>
+</g>
+<use xlink:href="#p9" fill="none" stroke="#2a2030" stroke-width="2.6"/>
+<use xlink:href="#p11" fill="#5e86c4"/>
+<use xlink:href="#p11" fill="#2a2030" opacity=".2"/>
+<g clip-path="url(#p12)">
+<use xlink:href="#p11" fill="#5e86c4" transform="translate(-2.7 -3)"/>
+</g>
+<use xlink:href="#p11" fill="none" stroke="#2a2030" stroke-width="2.6"/>
+<use xlink:href="#p13" fill="#f29e4c"/>
+<use xlink:href="#p13" fill="#2a2030" opacity=".2"/>
+<g clip-path="url(#p14)">
+<use xlink:href="#p13" fill="#f29e4c" transform="translate(-2.6 -2.9)"/>
+</g>
+<use xlink:href="#p13" fill="none" stroke="#2a2030" stroke-width="2.6"/>
+<use xlink:href="#p15" fill="#58b6c9"/>
+<use xlink:href="#p15" fill="#2a2030" opacity=".2"/>
+<g clip-path="url(#p16)">
+<use xlink:href="#p15" fill="#58b6c9" transform="translate(-2 -2.3)"/>
+</g>
+<use xlink:href="#p15" fill="none" stroke="#2a2030" stroke-width="2.6"/>
+<path d="M46.2 12L36.3 37.8M12 33.3L36.3 37.8L62.2 43.9L88 33.3M36.3 37.8L40.9 65.2L62.2 43.9L71.3 68.2L88 65.2M12 59.1L40.9 65.2L56.1 88M71.3 68.2L56.1 88" fill="none" stroke="#1d1a26" stroke-width="2.6"/>
+<use xlink:href="#p17" stroke="#2a2030" stroke-width="8.6"/>
+<use xlink:href="#p17" stroke="#fffafb" stroke-width="6"/>
+<path d="M21 34C21 26 26 21 33 21" fill="none" stroke="#fff" stroke-width="3.4" opacity=".9"/>
+</svg>
