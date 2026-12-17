@@ -3,8 +3,8 @@
   "short_name": "O'Wordle",
   "start_url": "./",
   "display": "standalone",
-  "background_color": "#fef7ff",
-  "theme_color": "#fef7ff",
+  "background_color": "#131313",
+  "theme_color": "#131313",
   "icons": [
     {
       "src": "icon-180.png",
