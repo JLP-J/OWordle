@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <!-- THE GAME'S VERSION. Raise it every time you push a change: copies people already have look at this line on GitHub
      and update themselves when it is higher than theirs. This is the only place it needs changing. Keep it near the top. -->
-<meta name="version" content="2.2">
+<meta name="version" content="2.2.1">
 <!-- Don't paint anything until the game has been drawn (the mark is right after the script that draws it), so a refresh never shows an empty page for a frame -->
 <link rel="expect" href="#drawn" blocking="render">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
@@ -322,6 +322,8 @@ body.m3-dark #keyboard .key, #keyboard:is(.kb-effect-glow, .kb-effect-lava) .key
 
 /* ---------- Dialogs and sheets ---------- */
 dialog:focus, dialog:focus-visible { outline: none; }   /* the pop-up itself takes focus as it opens: Tab then moves into it */
+dialog.warming { display: block; position: fixed; inset: 0 auto auto 0; visibility: hidden; pointer-events: none; z-index: -1; }
+dialog.warming .dlg { animation: none; }
 dialog { border: 0; padding: 0; background: transparent; color: var(--md-on-surface); max-width: none; max-height: none; overflow: visible; }
 dialog::backdrop { background: rgb(0 0 0 / .32); animation: fade .25s; }
 dialog.closing::backdrop { opacity: 0; transition: opacity .18s; }
@@ -6254,13 +6256,40 @@ function openSheet(name) {
   closeDrawer();
   RENDER[name]?.();
   openDialog($('#dlg-' + name));
-  // icons sized from their cards can only be measured once the page is open: do it now, before anything is drawn
+  fitSheet(name);
+  Where.sync();
+}
+// icons sized from their cards, and wording fitted to the width, can only be measured once the page is laid out
+function fitSheet(name) {
   if (name === 'quests' || name === 'achievements') sizeQuestIcons('#' + name + '-body');
   if (name === 'help') fitHelpLines();
   if (name === 'settings' || name === 'friends') pickWords(`#${name}-body p[data-words]`);
   if (name === 'level') fitXpNote();   // (drawn before it opened, when the note had no width to fit)
-  Where.sync();
 }
+/* Every page is built and measured once soon after the game starts, unseen, one page per quiet moment: the first time
+   a page opened it used to work out its wording and sizes (and load its pictures) while you waited, which was most of
+   the wait. Those answers are kept, so opening it only has to fill in the latest numbers and show it. Done again if
+   the screen changes size (a phone turned round), since the answers depend on the width. */
+const Warm = (() => {
+  const PAGES = ['level', 'settings', 'quests', 'achievements', 'stats', 'history', 'help'];
+  const idle = window.requestIdleCallback || (f => setTimeout(() => f({ timeRemaining: () => 50 }), 300));
+  let queue = [], t = 0;
+  function one(name) {
+    const dlg = $('#dlg-' + name);
+    if (!dlg || dlg.open || document.querySelector('.toast.trouble')) return;
+    dlg.classList.add('warming');
+    try { RENDER[name]?.(); fitSheet(name); void dlg.offsetHeight; }
+    catch (e) {}
+    finally { dlg.classList.remove('warming'); }
+  }
+  function next() {
+    if (!queue.length) return;
+    idle(() => { one(queue.shift()); next(); }, { timeout: 4000 });
+  }
+  function all() { queue = PAGES.slice(); next(); }
+  addEventListener('resize', () => { clearTimeout(t); t = setTimeout(all, 800); });
+  return { all };
+})();
 
 /* ---------- Where you were ----------
    The address shows the mode and what's open (#normal, #daily/stats, #normal/menu, #daily/result), so a refresh
@@ -6433,11 +6462,13 @@ RENDER.level = () => {
   const lv = window.userLevelData, need = xpForNext(lv.level);
   const levels = [...new Set(REWARDS_DB.map(r => r.lvl))].sort((a, b) => a - b);
   const startAt = Math.max(0, levels.findIndex(l => l >= lv.level)) + (levels.every(l => l < lv.level) ? levels.length - 1 : 0);   // the card the strip opens on
-  const nodes = levels.map(l => {
+  // each card's picture is drawn only once it's near the middle (see trackIcons): 250 of them at once made the page slow to open
+  trackIcons = levels.map(l => REWARDS_DB.find(x => x.lvl === l));
+  const nodes = levels.map((l, i) => {
     const rs = REWARDS_DB.filter(x => x.lvl === l), r = rs[0], got = lv.level >= l || rs.every(x => Kept.has(x.type, x.id)), pair = rs.length === 2 && rs[0].id === rs[1].id;
     const now = l === lv.level || (l === levels[levels.length - 1] && lv.level > l);
     return `<button class="node ${got ? 'got' : 'locked'}${now ? ' now' : ''}" data-act="pick-level" data-lvl="${l}" role="option" aria-selected="false" title="${got ? 'Unlocked' : 'Reach level ' + l}: ${esc(rewardName(r.type, r.id))}">
-      <div class="em">${rewardIcon(r)}</div><div class="ty">${pair ? 'Skin set' : TYPE_LABEL[r.type] || 'Reward'}</div><div class="nm">${esc(rewardName(r.type, r.id))}</div></button>`;
+      <div class="em">${Math.abs(i - startAt) <= TRACK_NEAR ? rewardIcon(r) : ''}</div><div class="ty">${pair ? 'Skin set' : TYPE_LABEL[r.type] || 'Reward'}</div><div class="nm">${esc(rewardName(r.type, r.id))}</div></button>`;
   }).join('');
   $('#level-body').innerHTML = `
     <div class="track-wrap settle"><button class="icon-btn track-nav l${startAt === 0 ? ' end' : ''}" data-act="track" data-v="-1" aria-label="Back"><span class="nv">${MI.chevL}</span></button>
@@ -6467,6 +6498,18 @@ RENDER.level = () => {
    card exactly in the middle: arrows, keys and clicks glide the chosen card there, and a drag or swipe
    settles on the nearest one when you let go. */
 let pickedLvl = 0;
+/* The cards' pictures: drawn for the cards within TRACK_NEAR of the middle, and for more as the strip moves (they're
+   in place long before they scroll into sight). The card keeps its size either way, so nothing shifts. */
+let trackIcons = [];
+const TRACK_NEAR = 8;
+function fillTrackIcons(g, mid) {
+  for (let i = Math.max(0, mid - TRACK_NEAR), hi = Math.min(g.nodes.length - 1, mid + TRACK_NEAR); i <= hi; i++) {
+    const n = g.nodes[i]; if (n._icon) continue;
+    n._icon = true;
+    const em = n.firstElementChild, r = trackIcons[i];
+    if (em && !em.firstChild && r) em.innerHTML = rewardIcon(r);
+  }
+}
 const CAROUSEL_MIN = .74;   // size of cards two or more places from the middle; neighbours sit half way
 function trackGeo(track = $('#track')) {
   const nodes = $$('#track .node'); if (nodes.length < 2) return null;
@@ -6481,6 +6524,7 @@ function onTrackScroll() {
   const g = trackGeo(); if (!g) return;
   const mid = g.track.scrollLeft + g.track.clientWidth / 2;
   const lo = Math.max(0, nearestIndex(g) - 4), hi = Math.min(g.nodes.length - 1, nearestIndex(g) + 4);
+  fillTrackIcons(g, nearestIndex(g));
   g.nodes.forEach((n, i) => {
     if (i < lo || i > hi) { if (n._sc !== CAROUSEL_MIN) { n.style.scale = CAROUSEL_MIN; n.style.removeProperty('--f'); n._sc = CAROUSEL_MIN; } return; }
     const d = Math.min(2, Math.abs(g.first + i * g.step - mid) / g.step);
@@ -6533,6 +6577,8 @@ function stepLevel(by) {
 function dragScroll(el) {
   let x0 = 0, s0 = 0, moved = false, down = false, samples = [];
   el.addEventListener('scroll', () => requestAnimationFrame(onTrackScroll), { passive: true });
+  // (the pictures straight away, in the same frame the strip moves, so even a fast glide never shows a card without one)
+  el.addEventListener('scroll', () => { const g = trackGeo(el); if (g) fillTrackIcons(g, nearestIndex(g)); }, { passive: true });
   el.addEventListener('pointerdown', e => {
     if (e.pointerType !== 'mouse' || e.button !== 0) return;
     down = true; moved = false; x0 = e.clientX; s0 = el.scrollLeft; samples = [];
@@ -7101,10 +7147,13 @@ function gameLines(p, r) {
   const want = all.reduce((a, b) => reach(b) > reach(a) ? b : a);   // the most pairs; on a tie, the fewer lines
   GAME_LINES.set(w, want); return want;
 }
+const PICKED = new Map();   // the texts, the width and the type size -> the wording picked for them
 function pickWords(sel) {
   for (const p of $$(sel)) {
     const options = wordsFor(p.dataset.words); if (!options || !p.offsetWidth) continue;
     const cs = getComputedStyle(p), k = p.getBoundingClientRect().width / p.offsetWidth || 1;
+    const memo = [options.join('\u0001'), Math.round(p.clientWidth * 10), cs.font, cs.letterSpacing, p.dataset.fit || '', p.dataset.lines || '', p.dataset.even ?? '-'].join('|');
+    if (PICKED.has(memo)) { const t = PICKED.get(memo); if (p.textContent !== t) p.textContent = t; continue; }
     const r = document.createRange(), full = (p.clientWidth - parseFloat(cs.paddingLeft) - parseFloat(cs.paddingRight)) * k;
     const res = options.map((t, i) => {
       p.textContent = t; r.selectNodeContents(p);
@@ -7127,7 +7176,7 @@ function pickWords(sel) {
       const near = Math.min(...res.map(x => Math.abs(x.lines - want)));
       best = res.filter(x => Math.abs(x.lines - want) === near).reduce((a, b) => b.fill > a.fill ? b : a);
     } else best = res.reduce((a, b) => b.score > a.score ? b : a);
-    p.textContent = best.t;
+    p.textContent = best.t; PICKED.set(memo, best.t);
   }
 }
 function fitHelpLines() {
@@ -9281,6 +9330,16 @@ let confettiCanvas = null;
         } catch (e) { return gameAudioCtx; }
     }
     ['touchend', 'pointerup', 'click', 'keydown'].forEach(t => addEventListener(t, wakeGameAudio, { capture: true, passive: true }));
+    /* Making the context takes a moment (a tenth of a second on a phone), and the first tap of a visit used to pay for
+       it before whatever it opened could show. So, while a sound is switched on, it's made in a quiet moment after the
+       game is up: it starts asleep, and the first tap only has to wake it, which is instant. */
+    (window.requestIdleCallback || (f => setTimeout(f, 1200)))(() => {
+        try {
+            if (gameAudioCtx || typeof settings === 'undefined' || !(settings.winSoundOn || settings.loseSoundOn || settings.keySoundOn)) return;
+            const AC = window.AudioContext || window.webkitAudioContext;
+            if (AC) gameAudioCtx = new AC();
+        } catch (e) {}
+    }, { timeout: 3000 });
 
     function playGameSound(type) {
         if (typeof settings === 'undefined' || !settings[type === 'win' ? 'winSoundOn' : 'loseSoundOn']) return;
@@ -11254,6 +11313,7 @@ Assets.tint = (k, svg) => /^(ui|mi|cb):/.test(k) ? svg : CB.text(svg);
 Assets.warm();
 if (settings.keySoundOn) loadEffects();   // the chosen sound effects, ready before the first key press
 Updates.start();
+setTimeout(() => Warm.all(), 600);   // (after the first screen and its pictures, so it never holds up the start)
 });
 </script>
 <i id="drawn" hidden></i>
