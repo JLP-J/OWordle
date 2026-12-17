@@ -2,10 +2,7 @@
   "name": "O'Wordle Gets Revamped",
   "short_name": "O'Wordle",
   "start_url": "./",
-  "display": "standalone",
-  "display_override": [
-    "fullscreen"
-  ],
+  "display": "fullscreen",
   "background_color": "#131313",
   "theme_color": "#131313",
   "icons": [
