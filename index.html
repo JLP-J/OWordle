@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <!-- THE GAME'S VERSION. Raise it every time you push a change: copies people already have look at this line on GitHub
      and update themselves when it is higher than theirs. This is the only place it needs changing. Keep it near the top. -->
-<meta name="version" content="2.1">
+<meta name="version" content="2.1.1">
 <!-- Don't paint anything until the game has been drawn (the mark is right after the script that draws it), so a refresh never shows an empty page for a frame -->
 <link rel="expect" href="#drawn" blocking="render">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
@@ -74,7 +74,9 @@ svg { display: block; }
 .title { flex-direction: row; align-items: center; gap: 10px; }
 /* The mark: a 2x2 of tiles in the palette's green, yellow and grey, as tall as the name beside it */
 /* sized from the name's own font size (the same clamp as .logo-main), so it is as tall as both lines of the name */
-.logo-mark { --s: calc(clamp(22px, 2.6vh, 30px) * .7); flex: none; display: grid; grid-template-columns: var(--s) var(--s); grid-template-rows: var(--s) var(--s); gap: 3px; transition: transform .2s var(--ease); }
+/* (will-change: the mark is always drawn on its own layer, the way it is while it turns. Otherwise the browser draws it
+   differently at rest and its squares jumped a fraction of a pixel, looking stretched or squashed, as each turn ended.) */
+.logo-mark { will-change: transform; --s: calc(clamp(22px, 2.6vh, 30px) * .7); flex: none; display: grid; grid-template-columns: var(--s) var(--s); grid-template-rows: var(--s) var(--s); gap: 3px; transition: transform .2s var(--ease); }
 .logo-mark i { display: block; width: var(--s); height: var(--s); border-radius: 28%; background: var(--t-correct); transition: background-color .3s; }
 .logo-mark i:nth-child(2) { background: var(--t-present); } .logo-mark i:nth-child(3) { background: var(--t-absent); }
 .title:hover .logo-mark { transform: rotate(-4deg) scale(1.04); }
@@ -129,7 +131,7 @@ dialog, dialog *, .drawer, .drawer *, #menu, #menu * { scrollbar-width: none; }
 
 /* ---------- Board ---------- */
 .board-wrap { flex: 1; min-height: 0; display: flex; flex-direction: column; align-items: center; justify-content: center; padding: 4px 12px; }
-.board { margin: auto 0; display: grid; grid-template-rows: repeat(6, var(--tile)); gap: var(--gap); transition: opacity .2s var(--ease), transform .2s var(--ease); }
+.board { position: relative; left: var(--bx, 0px); top: var(--by, 0px); margin: auto 0; display: grid; grid-template-rows: repeat(6, var(--tile)); gap: var(--gap); transition: opacity .2s var(--ease), transform .2s var(--ease); }
 /* Moving to another board: every tile (typed, coloured or empty) and every key fades to its plain look together,
    in place. The new board then starts plain, and any colours it already has fade in the same way. */
 .board.resetting .tile, .board.settling .tile { animation: none !important; }
@@ -162,6 +164,9 @@ dialog, dialog *, .drawer, .drawer *, #menu, #menu * { scrollbar-width: none; }
 .tile.present { --st: var(--t-present); --st-on: var(--t-present-on); }
 .tile.absent  { --st: var(--t-absent);  --st-on: var(--t-absent-on); }
 body.red-absent .tile.absent { --st: var(--t-red); --st-on: #fff; }
+/* (will-change: each tile is always drawn on its own layer, the way it is while it pops as you type; otherwise, with
+   the screen scaled to 125% or 150%, its letter and edges settled by up to a pixel as each pop ended) */
+.tile { will-change: transform; }
 .tile.pop { animation: pop .12s var(--ease); }
 .tile.shrink { animation: shrink .15s var(--ease); }
 .tile.win { animation: bounce .6s var(--ease) var(--td, 0ms); }
@@ -332,7 +337,7 @@ dialog.closing::backdrop { opacity: 0; transition: opacity .18s; }
   animation: dlg-in .35s var(--ease-em); container: dlg / inline-size;
 }
 dialog.small .dlg { width: min(400px, calc(100vw - 48px)); }
-/* A window sits on whole pixels. Centred, its corner can fall on a fraction of a pixel; while it animates in the
+/* A window sits on whole screen pixels (devPx: on a Retina screen or one scaled to 125%, a CSS pixel isn't one). Centred, its corner can fall on a fraction of a pixel; while it animates in the
    browser draws its contents from the nearest whole pixel, and once it settles the text, icons and switches inside
    jumped by that fraction. snapDialog measures where it lands and nudges it by the fraction (the drawer the same,
    from its right edge), so both draw from the same place. */
@@ -341,7 +346,9 @@ dialog.small .dlg { width: min(400px, calc(100vw - 48px)); }
 #dlg-history .dlg { height: max(60dvh, calc(100dvh - 2 * var(--toast-room))); }   /* a set height: changing a filter never resizes it */
 #dlg-history .dlg-body { flex: 1; min-height: 0; }   /* the inside fills that height, so a dropdown's list always has room to open in full */
 dialog.closing .dlg { animation: dlg-out .18s var(--ease) forwards; }
-@keyframes dlg-in { from { opacity: 0; transform: translateY(16px) scale(.97); } }
+/* (it slides and fades in, without growing: while anything is scaled, even 97% to 100%, the browser draws its text and
+   edges between screen pixels, and when the growth ended they snapped onto them, so everything inside jumped a pixel) */
+@keyframes dlg-in { from { opacity: 0; transform: translateY(16px); } }
 @keyframes dlg-out { to { opacity: 0; transform: translateY(10px) scale(.98); } }
 @media (min-width: 601px) {
   dialog.closing .dlg { animation: dlg-glide-out .24s cubic-bezier(.4, 0, .2, 1) forwards; }
@@ -535,6 +542,9 @@ dialog.small .dlg-body { padding: 16px 24px 20px; color: var(--md-on-surface-var
 .dd .icon-btn { position: absolute; top: -5px; right: -5px; z-index: 1; width: 28px; height: 28px; min-width: 0; padding: 0; border-radius: 50%;
   background: var(--md-primary); color: var(--md-on-primary); border: 0;
   transition: transform .15s var(--ease), opacity .15s, background-color .2s; }
+/* (will-change: the dropdowns' play buttons and the level track's arrows are always drawn on their own layer, the way
+   they are while they grow on hover; otherwise their icons jumped a fraction of a pixel as the hover ended) */
+.dd .icon-btn, .track-nav { will-change: transform; }
 .dd .icon-btn:hover { transform: scale(1.06); background: color-mix(in srgb, var(--md-on-primary) 12%, var(--md-primary)); }
 .dd .icon-btn:active { transform: scale(.92); }
 /* another dropdown's open menu is about to run over it: it shrinks away as the menu's edge reaches it, and grows back as
@@ -5589,8 +5599,9 @@ function fitBoard() {
   const gap = h > 700 ? 10 : h > 480 ? 8 : 6;
   const byWidth = (w - gap * (G.len - 1)) / G.len;
   const t = Math.max(26, Math.floor(Math.min(byWidth, (h - gap * 5) / MAX_GUESSES, 120)));
-  document.documentElement.style.setProperty('--gap', gap + 'px');
-  document.documentElement.style.setProperty('--tile', t + 'px');
+  // (whole screen pixels, not just whole CSS pixels: see snapBoard)
+  document.documentElement.style.setProperty('--gap', devPx(gap) + 'px');
+  document.documentElement.style.setProperty('--tile', devPx(t, Math.floor) + 'px');
   const t5 = Math.max(26, Math.floor(Math.min((w - gap * 4) / 5, (h - gap * 5) / MAX_GUESSES, 120)));
   document.documentElement.style.setProperty('--board5', (t5 * 5 + gap * 4) + 'px');
   /* One lane at every window size, shared by the status bar and the keyboard.
@@ -5600,7 +5611,20 @@ function fitBoard() {
   const lane = Math.round(Math.min(w, LANE_RULE === 'seven' ? t7 * 7 + gap * 6
     : Math.max(t * G.len + gap * (G.len - 1), t5 * 5 + gap * 4, Math.min(w, 300))));
   if (lane !== fitBoard.lane) { fitBoard.lane = lane; document.documentElement.style.setProperty('--lane', lane + 'px'); }
+  snapBoard();
 }
+/* The board sits on whole screen pixels, as the pop-ups do. A tile pops as you type into it and flips as it's revealed,
+   and while it moves the browser draws it at its exact place; at rest it rounds its edges and letter onto the screen's
+   pixels. With the board centred between other things its corner is usually between two pixels, so each tile, letter
+   and all, settled by up to a pixel as its pop or flip ended. With the tiles and gaps whole screen pixels (fitBoard) and
+   the corner nudged onto one, there's nothing to round. */
+function snapBoard() {
+  const b = $('#board'); if (!b || getComputedStyle(b).transform !== 'none') return;
+  const r = b.getBoundingClientRect(); if (!r.width) return;
+  const x = r.left - (parseFloat(b.style.getPropertyValue('--bx')) || 0), y = r.top - (parseFloat(b.style.getPropertyValue('--by')) || 0);
+  b.style.setProperty('--bx', (devPx(x) - x).toFixed(4) + 'px'); b.style.setProperty('--by', (devPx(y) - y).toFixed(4) + 'px');
+}
+if (window.ResizeObserver) new ResizeObserver(() => snapBoard()).observe(document.documentElement);
 const phone = matchMedia('(max-width: 599px)');
 function setTile(r, c, letter) {
   const t = tileEl(r, c);
@@ -6569,15 +6593,25 @@ function snapDialog(dlg) {
   const box = dlg.querySelector('.dlg'); if (!box || !dlg.open) return;
   const r = dlg.getBoundingClientRect();
   if (!r.width) return;
-  const near = v => Math.round(v) - v, up = v => Math.ceil(v - .001) - v;
+  const near = v => devPx(v) - v, up = v => devPx(v, Math.ceil) - v;
   box.style.setProperty('--snap-x', near(r.left).toFixed(4) + 'px');
   box.style.setProperty('--snap-y', (r.bottom >= innerHeight - 1 ? up(r.top) : near(r.top)).toFixed(4) + 'px');
 }
 function snapDrawer() {
   const d = $('#drawer'); if (!d) return;
   const left = document.documentElement.clientWidth - d.getBoundingClientRect().width;
-  d.style.setProperty('--snap-x', (Math.ceil(left - .001) - left).toFixed(4) + 'px');
+  d.style.setProperty('--snap-x', (devPx(left, Math.ceil) - left).toFixed(4) + 'px');
 }
+/* The nearest place on the screen's own pixels. A CSS pixel is 2 of them on a Retina screen, 1.25 on a Windows PC set
+   to 125%, and any amount with the browser zoomed, so a whole CSS pixel is often still between two screen pixels:
+   rounding has to be to the screen's. (round: Math.round for the nearest, Math.ceil for the next one down the screen) */
+function devPx(v, round = Math.round) { const k = window.devicePixelRatio || 1; return round(v * k - (round === Math.ceil ? .001 : 0)) / k; }
+/* Moved to a screen of another sharpness, or zoomed: snap again. (A zoom fires 'resize' too, but moving the window
+   to another screen may not.) */
+(function watchSharpness() {
+  const mq = matchMedia(`(resolution: ${window.devicePixelRatio || 1}dppx)`);
+  mq.addEventListener?.('change', () => { document.querySelectorAll('dialog[open]').forEach(snapDialog); snapDrawer(); if (typeof fitBoard === 'function') fitBoard(); watchSharpness(); }, { once: true });
+})();
 if (window.ResizeObserver) { const ro = new ResizeObserver(es => es.forEach(e => snapDialog(e.target))); $$('dialog').forEach(d => ro.observe(d)); }   // a window that changes height is re-centred
 addEventListener('resize', () => { $$('dialog[open]').forEach(snapDialog); snapDrawer(); });
 /* The fade under a window's header follows its body's scroll: none at the top, full after 28px. */
@@ -7766,7 +7800,9 @@ RENDER.settings = () => {
     </section>
     <section class="set-card">
       <div class="sec">Customisation</div>
-      <div class="dd-grid">${dd('key_sfx')}${dd('theme')}${dd('bg_gradient')}${dd('bg_anim')}${dd('kb_effect')}${dd('board_skin')}${dd('confetti')}${dd('confetti_color')}${dd('win_sfx')}${dd('lose_sfx')}${apart(dd('event'))}${apart(listDD('cb'))}</div>
+      <!-- two columns (the grid fills across, so they alternate): on the left Confetti, Confetti colours, Win sound, Lose
+           sound and Sound effects; on the right Palette, Background, Ambience, Keyboard skin and Board skin -->
+      <div class="dd-grid">${[['confetti', 'theme'], ['confetti_color', 'bg_gradient'], ['win_sfx', 'bg_anim'], ['lose_sfx', 'kb_effect'], ['key_sfx', 'board_skin']].flat().map(dd).join('')}${apart(dd('event'))}${apart(listDD('cb'))}</div>
       ${own ? `<div class="colour-row">
         <label class="hue"><span class="hue-label">Palette</span><span class="m3" style="--p:${hueOf(settings.seedColor) / 359}; --pick:${esc(settings.seedColor)}"><i class="m3-on"></i><i class="m3-off"></i><i class="m3-knob"></i><input type="range" id="f-hue" min="0" max="359" step="1" value="${hueOf(settings.seedColor)}" aria-label="Colour"></span></label>
         ${seg('color-mode', [['light', 'Light'], ['dark', 'Dark']], settings.colorMode)}
